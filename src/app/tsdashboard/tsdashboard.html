@@ -1,0 +1,28 @@
+<div class="dashboard" dir="rtl">
+
+  <aside class="sidebar">
+    <img src="logo.png" alt="شعار الجامعة" class="logo">
+    <div class="user-box">
+      <p class="name">حسين القرني</p>
+      <p class="role">فني الدعم</p>
+    </div>
+    <nav class="nav-menu">
+      <button routerLink="/dashboard" class="nav-item">الصفحة الرئيسية</button>
+      <button (click)="assign()" routerLink="['/appointments']" class="nav-item">التعيينات</button>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <h1>الدعم الفني</h1>
+
+    <section class="next-appointment">
+      <h3>التعيين القادم</h3>
+
+    </section>
+
+    <section class="previous-appointments">
+      <h3>التعيينات المكتملة (لم يصدر لها تقرير)</h3>
+
+    </section>
+  </main>
+</div>
