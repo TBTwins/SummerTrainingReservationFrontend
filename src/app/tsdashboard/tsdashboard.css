@@ -7,12 +7,22 @@
 /* الشريط الجانبي */
 .sidebar {
   width: 250px;
-  background: linear-gradient(to bottom, #2e7d32, #1b5e20);
+  background: linear-gradient(to bottom, #2e7d32, #000000);
   color: white;
   display: flex;
   flex-direction: column;
   align-items: center;
   padding: 20px;
+}
+
+.notifications-box{
+  width: 350px;
+  height: 400px;
+  color: rgb(168, 168, 168);
+  background-color: #939393;
+  float: left;
+  border-radius: 8px;
+  margin-top: 100px;
 }
 
 .logo {
@@ -61,7 +71,7 @@
 .main-content {
   flex-grow: 1;
   padding: 30px;
-  background-color: #f4f4f4;
+  background-color: #ffffff;
 }
 
 .next-appointment, .previous-appointments {
