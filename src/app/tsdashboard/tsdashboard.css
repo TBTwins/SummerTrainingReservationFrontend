@@ -4,7 +4,7 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* الشريط الجانبي */
+
 .sidebar {
   width: 250px;
   background: linear-gradient(to bottom, #5D8C6D, #19261E);
@@ -39,16 +39,16 @@
   width: 210px;
   border-radius: 8px;
   border: 1px solid #5f5f5f;
+  
 }
 
 .user-box .name {
+  margin-top: 10px;
   font-weight: bold;
   font-size: 18px;
+  margin-bottom: 5px;
 }
 
-.user-box .role {
-  font-size: 14px;
-}
 
 .nav-menu {
   width: 100%;
@@ -104,3 +104,16 @@
 }
 
 
+
+.logout-button{
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 25px;
+  margin-top: 5px;
+}
+
+.logout-button :hover{
+  color: rgb(202, 37, 37);
+
+}

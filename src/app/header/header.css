@@ -1,0 +1,19 @@
+.main-header {
+  background-color: #d3d0d0; /* رصاصي فاتح */
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.main-header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #222; /* لون أسود تقريباً */
+  font-weight: bold;
+}

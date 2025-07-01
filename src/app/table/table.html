@@ -1,1 +1,70 @@
-<p>table works!</p>
+<div class="wrapper">
+  <div class="table-wrapper">
+    <!-- شريط الفلترة + البحث -->
+    <div class="actions">
+      <!-- زر إظهار قائمة الفلترة -->
+      <button class="filter-btn" (click)="toggleRoleFilter()">
+        <svg class="icon" viewBox="0 0 24 24">
+          <path d="M3 5h18l-7 7v6l-4-2v-4L3 5z"/>
+        </svg>
+        <span>فلترة حسب الدور</span>
+      </button>
+
+      <!-- القائمة المنسدلة للدوار -->
+      <div class="role-filter" *ngIf="showRoleFilter">
+        <select [(ngModel)]="selectedRole">
+          <option value="">كل الأدوار</option>
+          <option *ngFor="let r of roles" [value]="r">{{ r }}</option>
+        </select>
+      </div>
+
+      <!-- صندوق البحث -->
+      <div class="search">
+        <input
+          type="text"
+          placeholder="ابحث..."
+          [(ngModel)]="searchText"
+        />
+        
+      </div>
+    </div>
+
+    <!-- الجدول -->
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>الرقم</th>
+          <th>الاسم</th>
+          <th>تاريخ التسجيل</th>
+          <th>الدور الوظيفي</th>
+          <th>الإجراء</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let user of filteredUsers; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>{{ user.id }}</td>
+          <td class="name-cell">
+            <div class="avatar">{{ getInitials(user.name) }}</div>
+            {{ user.name }}
+          </td>
+          <td>{{ user.registerDate }}</td>
+          <td>{{ user.role }}</td>
+          <td class="actions-cell">
+            <button class="edit-btn" (click)="editUser(user)">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M15.232 5.232l3.536 3.536M4 13.5V18h4.5l10.768-10.768-4.5-4.5L4 13.5z"/>
+              </svg>
+            </button>
+            <button class="delete-btn" (click)="deleteUser(user)">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M19 7l-.867 12.142A2 2 0 0 1 16.138 21H7.862a2 2 0 0 1-1.995-1.858L5 7m5 4v6m4-6v6M1 7h22M8 7V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3"/>
+              </svg>
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -3,19 +3,25 @@ import { Router } from '@angular/router';
 import { Report } from "../report/report";
 import { CardList } from '../card-list/card-list';
 
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-tsdashboard',
-  imports: [Report ,CardList],
+  imports: [CommonModule],
   templateUrl: './tsdashboard.html',
   styleUrl: './tsdashboard.css'
 })
 export class TSdashboard {
 
+  UserRoles:string[] = ['SystemManager','Technical'];
   constructor(private router:Router){}
   
 assign(){
 this.router.navigate(['/appointmets']);
 }
+
+logout(){
+  this.router.navigate(['/']);
+  }
 
 }
