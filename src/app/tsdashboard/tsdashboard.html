@@ -4,10 +4,33 @@
     <img src="logo.png" alt="شعار الجامعة" class="logo">
     <div class="user-box">
       <p class="name">حسين القرني</p>
-      <p class="role">فني الدعم</p>
+      <button (click)="logout()" class="logout-button" aria-label="تسجيل خروج" >
+        <i class="fas fa-power-off"></i>
+      </button>
     </div>
     <nav class="nav-menu">
       <button routerLink="/dashboard" class="nav-item">الصفحة الرئيسية</button>
+        <div *ngFor="let UserRole of UserRoles">
+            <div *ngIf="UserRole === 'SystemManager'">
+              <button routerLink="/dashboard" class="nav-item">إدارة المستخدمين</button>
+              <button routerLink="/dashboard" class="nav-item">إدارة الحجوزات</button>
+              <button routerLink="/dashboard" class="nav-item">إدارة المرافق</button>
+              <button routerLink="/dashboard" class="nav-item">إدارة الطلبات</button>
+            </div>
+          
+            <div *ngIf="UserRole === 'TechnicalManager'">
+              <button routerLink="/dashboard" class="nav-item">إدارة التعيينات</button>
+              <button routerLink="/dashboard" class="nav-item">إدارة التقارير</button>
+            </div>
+          
+            <div *ngIf="UserRole === 'Instructor'">
+              <button routerLink="/dashboard" class="nav-item">الحجوزات</button>
+            </div>
+          
+            <div *ngIf="UserRole === 'Technical'">
+              <button routerLink="/dashboard" class="nav-item">التعيينات</button>
+            </div>
+        </div>
     </nav>
   </aside>
 
