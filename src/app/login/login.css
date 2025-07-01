@@ -6,7 +6,7 @@
 
 .left-side {
   flex: 0 0 65%; 
-  background: linear-gradient(to bottom, #2e7d32, #1b5e20); 
+  background: linear-gradient(to bottom, #5D8C6D, #19261E);
   color: white;
   display: flex;
   flex-direction: column;
@@ -17,7 +17,7 @@
 
 .right-side {
   flex: 1; 
-  background-color: #f9f9f9;
+  background: linear-gradient(to bottom, #ffffff 0% ,#CBCBCB 100%);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -46,4 +46,8 @@
 
 .left-side button:hover {
   background-color: #dcdcdc;
+}
+
+.user-box{
+
 }
