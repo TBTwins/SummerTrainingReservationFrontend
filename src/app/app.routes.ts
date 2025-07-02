@@ -5,6 +5,7 @@ import { Splash } from './splash/splash';
 import { Table } from './table/table';
 import { ActionButton } from './action-button/action-button';
 
+import { CardList } from './card-list/card-list';
 //import { Appointments } from './appointments/appointments';
 
 export const routes: Routes = [
@@ -14,5 +15,7 @@ export const routes: Routes = [
     {path: 'TSdashboard', component:TSdashboard},
     {path: 'table', component:Table},
     {path: 'actionbutton', component:ActionButton},
+     {path: 'cards' , component: CardList , pathMatch: 'full'}
+  ,
     //{path: 'appointmets', component: Appointments}
 ];
