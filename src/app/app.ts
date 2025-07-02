@@ -5,9 +5,10 @@ import { Header } from './header/header';
 import { Footer } from './footer/footer';
 import { loginComponent } from './login/loginComponent';
 import { Table } from './table/table';
+import { ActionButton } from './action-button/action-button';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash],
+  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
