@@ -1,0 +1,23 @@
+<div *ngFor="let UserRole of UserRoles" class="actionButton">
+    <div *ngIf="UserRole === 'SystemManager','TechnicalManager'">
+        <button routerLink="">
+            عرض الطلبات
+            <i class="fas fa-envelope"></i>
+        </button>
+    </div>
+
+
+    <div *ngIf="UserRole === 'Instructor'">
+        <button routerLink="">
+            إنشاء حجز جديد
+            <i class="fas fa-envelope"></i>
+        </button>
+    </div>
+
+    <div *ngIf="UserRole === 'Technical'">
+        <button routerLink="" >
+            مراسلة المسؤول
+            <i class="fas fa-envelope"></i>
+        </button>
+    </div>
+</div>
