@@ -29,7 +29,7 @@ export type rreservationes = {
 .card-container {
   width: 100%;
   max-width: 1200px;
-  height: 300px;
+  height: 250px;
   margin: 0 auto;
   padding: 20px;
   display: flex;

@@ -1,11 +1,17 @@
-import { Component, input } from '@angular/core';
+import { Component, inject, input, signal } from '@angular/core';
 import { rreservationes } from '../card-list';
 import { CommonModule } from '@angular/common';
+import { Modal } from "../../shared/modal/modal";
+import {Dialog, DIALOG_DATA, DialogModule} from '@angular/cdk/dialog';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+
+
+
 
 
 @Component({
   selector: 'app-res-upcoming',
-  imports: [CommonModule],
+  imports: [CommonModule, ],
 
   template: `
     
@@ -21,14 +27,18 @@ import { CommonModule } from '@angular/common';
     </p>
 
     <div class="d-flex justify-content-between gap-2">
-      <button type="button" class="btn btn-outline-info btn-sm flex-grow-1 ">
+      <button type="button" class="btn btn-outline-info btn-sm flex-grow-1 " (click)="openModal()">
         تفاصيل الحجز
       </button>
+      
       <button type="button" class="btn btn-outline-success btn-sm flex-grow-1 fs-9">
         تعديل الحجز
       </button>
+      
     </div>
+    
   </div>
+ 
 </div>
 
 
@@ -83,4 +93,15 @@ throw new Error('Method not implemented.');
 
   rreservationes = input.required<rreservationes>();
 
+
+  private dialog = inject(Dialog)
+  protected openModal(){
+    this.dialog.open(Modal, {
+      minWidth: '300px',
+     
+    })
+  }
 }
+    
+    
+

@@ -7,7 +7,7 @@ import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-tsdashboard',
-  imports: [CommonModule],
+  imports: [CommonModule , CardList],
   templateUrl: './tsdashboard.html',
   styleUrl: './tsdashboard.css'
 })
