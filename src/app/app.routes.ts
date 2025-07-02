@@ -2,6 +2,9 @@ import { Routes } from '@angular/router';
 import { loginComponent } from './login/loginComponent';
 import { TSdashboard } from './tsdashboard/tsdashboard';
 import { Splash } from './splash/splash';
+import { Table } from './table/table';
+import { ActionButton } from './action-button/action-button';
+
 //import { Appointments } from './appointments/appointments';
 
 export const routes: Routes = [
@@ -9,5 +12,7 @@ export const routes: Routes = [
     {path:'login', component: loginComponent},
     {path: 'splash', component:Splash},
     {path: 'TSdashboard', component:TSdashboard},
+    {path: 'table', component:Table},
+    {path: 'actionbutton', component:ActionButton},
     //{path: 'appointmets', component: Appointments}
 ];
