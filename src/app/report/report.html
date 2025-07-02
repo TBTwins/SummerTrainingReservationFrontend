@@ -1,1 +1,62 @@
-<p>report works!</p>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Report Popup</title>
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <!-- Popup Overlay -->
+  <div class="popup-overlay">
+    <!-- Popup Container -->
+    <div class="popup-container">
+      <!-- Header -->
+      <div class="popup-header">
+        <h2 class="popup-title">تقرير فني دعم #1872</h2>
+      </div>
+
+      <!-- Form Content -->
+      <div class="popup-content">
+        <form class="support-form">
+          <!-- Form Fields Row -->
+          <div class="form-row">
+            <!-- Building Number Field -->
+            <div class="form-group">
+              <label class="form-label">رقم المبنى</label>
+              <div class="input-container">
+                <input 
+                  type="number" 
+                  class="form-input" 
+                  placeholder="535"
+                />
+              </div>
+            </div>
+
+            <!-- Number of Selected Students Field -->
+            <div class="form-group">
+              <label class="form-label">عدد الطلاب المختبرين</label>
+              <div class="input-container">
+                <input 
+                  type="number" 
+                  class="form-input" 
+                  placeholder="25"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Notes Section -->
+          <div class="form-group notes-group">
+            <label class="form-label">ملاحظات</label>
+            <div class="textarea-container">
+              <textarea 
+                class="form-textarea"
+                placeholder=""
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="form-actions">
+            <button type="submit" class="submit-btn">حفظ</button>

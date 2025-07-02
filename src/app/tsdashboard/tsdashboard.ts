@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
+import { report } from 'node:process';
+import { Report } from '../report/report';
 
 @Component({
   selector: 'app-tsdashboard',
