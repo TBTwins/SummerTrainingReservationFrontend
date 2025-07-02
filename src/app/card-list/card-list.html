@@ -1,1 +1,7 @@
-<p>card-list works!</p>
+<div class="card-container">
+
+    @for (rreservationes of reservation(); track rreservationes.id) {
+          <app-res-upcoming [rreservationes]="rreservationes" />
+          }
+    
+</div>

@@ -1,0 +1,19 @@
+<div class="notifications-box">
+    <div class="panel-header" (click)="toggleNotifications()">
+        <span>
+            <i [ngClass]="showNotifications ? 'fa fa-chevron-down' : 'fa fa-chevron-up'" id="notification-head">
+                التنبيهات
+            </i>
+        </span>
+    </div>
+    <div class="notification-body" *ngIf="showNotifications">
+        <p class="notification">
+            hello asjkas
+        </p>
+        <p class="notification">
+            hello asjkas
+        </p>
+    </div>
+    
+</div>
+
