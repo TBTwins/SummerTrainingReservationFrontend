@@ -7,7 +7,7 @@ import { loginComponent } from './login/loginComponent';
 import { Table } from './table/table';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash],
+  imports: [RouterOutlet,Header,Footer,loginComponent,Table,Splash],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

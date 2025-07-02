@@ -5,77 +5,7 @@
 }
 
 
-.sidebar {
-  width: 250px;
-  background: linear-gradient(to bottom, #5D8C6D, #19261E);
-  color: white;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 20px;
-}
 
-.notifications-box{
-  width: 350px;
-  height: 400px;
-  color: #a8a8a8;
-  background-color: #DBDBDB;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
-  border: 1px solid #5f5f5f;
-  float: left;
-  border-radius: 8px;
-  margin-top: 100px;
-}
-
-.logo {
-  width: 120px;
-  margin-bottom: 15px;
-}
-
-.user-box {
-  text-align: center;
-  margin-bottom: 30px;
-  background-color: #87a08f;
-  width: 210px;
-  border-radius: 8px;
-  border: 1px solid #5f5f5f;
-  
-}
-
-.user-box .name {
-  margin-top: 10px;
-  font-weight: bold;
-  font-size: 18px;
-  margin-bottom: 5px;
-}
-
-
-.nav-menu {
-  width: 100%;
-}
-
-.nav-item {
-  display: block;
-  padding: 10px;
-  color: white;
-  text-decoration: none;
-  margin-bottom: 5px;
-  margin-right: -10px;
-  background-color: #87a08f;
-  /*87a08f  -  65846e*/
-  border-radius: 6px;
-  text-align: center;
-  border: #a5a5a5;
-    width: 230px;
-  font-size: 18px;
-  
-}
-
-
-.nav-item:hover {
-  background-color: rgb(163, 163, 163);
-}
- 
 .main-content {
   flex-grow: 1;
   padding: 30px;
@@ -105,15 +35,3 @@
 
 
 
-.logout-button{
-  background: none;
-  border: none;
-  color: #ffffff;
-  font-size: 25px;
-  margin-top: 5px;
-}
-
-.logout-button :hover{
-  color: rgb(202, 37, 37);
-
-}
