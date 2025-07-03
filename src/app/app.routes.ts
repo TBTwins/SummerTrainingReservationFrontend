@@ -9,7 +9,7 @@ import { CardList } from './card-list/card-list';
 //import { Appointments } from './appointments/appointments';
 
 export const routes: Routes = [
-    {path:'', redirectTo:'splash', pathMatch:'full'},
+
     {path:'login', component: loginComponent},
     {path: 'splash', component:Splash},
     {path: 'TSdashboard', component:TSdashboard},
@@ -17,5 +17,6 @@ export const routes: Routes = [
     {path: 'table', component:Table},
     {path: 'actionbutton', component:ActionButton},
      {path: 'cards' , component: CardList , pathMatch: 'full'},
+         {path:'', redirectTo:'splash', pathMatch:'full'},
     //{path: 'appointmets', component: Appointments}
 ];
