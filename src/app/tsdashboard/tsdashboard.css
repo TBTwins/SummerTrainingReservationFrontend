@@ -4,12 +4,14 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-
-
 .main-content {
   flex-grow: 1;
   padding: 30px;
   background-color: #ffffff;
+}
+.notification-button-box {
+  text-align: left;
+  margin-top: 40px;
 }
 
 .next-appointment, .previous-appointments {
