@@ -1,15 +1,18 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
+import { Sidebar } from '../sidebar/sidebar';
 import { Report } from "../report/report";
+import { CardList } from '../card-list/card-list';
 
 import { CommonModule } from '@angular/common';
 import { Notification } from '../notification/notification';
-import { Sidebar } from '../sidebar/sidebar';
 import { report } from 'node:process';
+import { ActionButton } from '../action-button/action-button';
+
 
 @Component({
   selector: 'app-tsdashboard',
-  imports: [CommonModule ,Notification,Sidebar],
+  imports: [CommonModule,CardList,Notification,Sidebar,Report,ActionButton],
   templateUrl: './tsdashboard.html',
   styleUrl: './tsdashboard.css'
 })

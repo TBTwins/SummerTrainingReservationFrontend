@@ -7,7 +7,7 @@
       </button>
     </div>
     <nav class="nav-menu">
-      <button routerLink="/dashboard" class="nav-item">الصفحة الرئيسية</button>
+      <button (click)="homepage()" class="nav-item">الصفحة الرئيسية</button>
         <div *ngFor="let UserRole of UserRoles">
             <div *ngIf="UserRole === 'SystemManager'">
               <button routerLink="/dashboard" class="nav-item">إدارة المستخدمين</button>

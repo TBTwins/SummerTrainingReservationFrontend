@@ -1,0 +1,102 @@
+.input-box{
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    height: 50px;
+    border: 1px solid rgb(111, 111, 111);
+    border-radius: 8px;
+    background: linear-gradient(to top, #CBCBCB ,white );
+    margin-top: 20px;
+    margin-right: 70px;
+    font-size: 25px;
+    color: rgb(0, 0, 0,0.5);
+    padding: 5px;
+}
+
+
+
+.page-content {
+    padding-top: 280px; /* يعوّض عن ارتفاع الهيدر + تنفس */
+    padding-right: 250px;
+  }
+  .form-layout {
+    display: flex;
+    flex-direction: row; /* عشان RTL */
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  .input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+.dashboard {
+    display: flex;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+.dropdown-options {
+    margin-top: 10px;
+    padding: 10px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 500px;
+    height: 400px;
+  }
+  
+
+  
+  .next-appointment, .previous-appointments {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+.confirm-button{
+    display: inline-flex;            
+    align-items: center;               
+    gap: 0.5rem;    
+    bottom: 10;  
+    height: 50px;
+    margin-top: 200px; 
+    margin-right: 500px;
+    padding: 20px;
+                  
+    background-color: #047857;         
+    color: #ffffff;                    
+    border: none;                      
+    border-radius: 0.375rem;           
+  
+    font-size: 1.5rem;                  
+    font-weight: 600;                  
+    cursor: pointer;                   
+    direction: rtl;                     
+    transition: background-color 0.2s;  
+  }
+  
+  
+.confirm-button button:hover {
+    background-color: #065f46; 
+  }
+  
+  
+.confirm-button button p {
+    font-size: 1.5rem; 
+    line-height: 1;  
+  } 
+
+  
+  
+  
+  
+  
+  
