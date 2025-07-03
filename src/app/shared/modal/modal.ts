@@ -27,8 +27,11 @@ import { CommonModule } from '@angular/common';
       </div>
     </div>
 
+<div class="button-group">
     <button class="action-button">موقع المبنى</button>
     <button class="action-button outline">تواصل مع مشرف المبنى</button>
+    </div>
+
   </div>
 
 
@@ -57,11 +60,12 @@ import { CommonModule } from '@angular/common';
       display: block;
       width: 60vw;
       height: 60vh;
-      background: white;
-      border-radius: 12px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
-      padding: 20px;
-      box-sizing: border-box;
+      background: transparent;
+      // border-radius: 12px;
+      // box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+      // padding: 20px;
+      // box-sizing: border-box;
+      
     }
 .reservation-grid {
   display: grid;
@@ -70,8 +74,9 @@ import { CommonModule } from '@angular/common';
   gap: 20px;
   padding: 20px;
   width: 50vw;
-  height: 50vh;
+  height: 45vh;
   background: #ffffff;
+  
   border: 1px solid #ccc;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
@@ -85,6 +90,9 @@ import { CommonModule } from '@angular/common';
   font-size: 16px;
   margin: 8px 0;
   grid-column: 2;
+      margin-right: 10px;
+
+
   /* remove display: grid */
 }
 
@@ -94,7 +102,8 @@ import { CommonModule } from '@angular/common';
   align-items: flex-start;
   justify-content: flex-start;
   gap: 10px;
-  grid-column: 1;           /* add missing semicolon */
+  grid-column: 1 ;           /* add missing semicolon */
+    border-left: 1px solid #ddd
 }
 
 .icon-title {
@@ -132,6 +141,7 @@ import { CommonModule } from '@angular/common';
   cursor: pointer;
   width: 100%;
   max-width: 220px;
+
 }
 
 .action-button.outline {
@@ -139,6 +149,16 @@ import { CommonModule } from '@angular/common';
   border: 2px solid #11644e;
   color: #11644e;
 }
+
+
+.button-group {
+  margin-top: 45px; /* or whatever spacing you need */
+    margin-right: 55px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* space between the two buttons */
+}
+
 
   `]
 })
