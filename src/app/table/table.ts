@@ -2,76 +2,132 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 
+import { UsersDataService, User } from '../users-data';
+
 @Component({
   selector: 'app-table',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [
+    CommonModule,
+    FormsModule
+  ],
   templateUrl: './table.html',
   styleUrls: ['./table.css']
 })
 export class Table implements OnInit {
-  // نص البحث
-  searchText: string = '';
-  // التحكم بإظهار/إخفاء قائمة الفلترة
-  showRoleFilter: boolean = false;
-  // الدور المختار
-  selectedRole: string = '';
-  // قائمة الأدوار
-  roles: string[] = [
-    'مشرف مبنى',
-    'عضو هيئة تدريس',
-    'مسؤول دعم فني',
-    'فني دعم'
-  ];
+  searchText = '';
+  showRoleFilter = false;
+  selectedRole = '';
+  roles = ['مشرف مبنى', 'عضو هيئة تدريس', 'مسؤول دعم فني', 'فني دعم'];
 
-  // بيانات للتجربة
-  users = [
-    { id: '000123', name: 'عمر محمد',   registerDate: '08/12/24', role: 'مشرف مبنى'       },
-    { id: '000122', name: 'أحمد فهد',   registerDate: '07/11/24', role: 'مشرف مبنى'       },
-    { id: '000321', name: 'جميل ناصر',  registerDate: '17/05/24', role: 'عضو هيئة تدريس' },
-    { id: '000231', name: 'خالد أحمد',  registerDate: '14/10/24', role: 'مسؤول دعم فني'  },
-    { id: '000221', name: 'محمد أحمد',  registerDate: '05/06/24', role: 'فني دعم'         }
-  ];
+  users: User[] = [];
+
+  showDeleteConfirm = false;
+  userToDelete: User | null = null;
+
+  showEditModal = false;
+  userToEdit: User | null = null;
+  editRoles: string[] = []; // ← مصفوفة الأدوار المعدلة
+
+  constructor(private usersData: UsersDataService) {}
 
   ngOnInit(): void {
-    // لاحقاً: this.userService.getUsers().subscribe(data => this.users = data);
+    this.usersData.users$.subscribe(list => this.users = list);
   }
 
-  // تظهر أو تخفي القائمة المنسدلة للفلترة حسب الدور
   toggleRoleFilter() {
     this.showRoleFilter = !this.showRoleFilter;
   }
 
-  // تعيد قائمة المستخدمين بعد تطبيق البحث والفلترة حسب الدور
-  get filteredUsers() {
+  get filteredUsers(): User[] {
     const txt = this.searchText.trim().toLowerCase();
     return this.users.filter(u => {
-      const matchText =
-        u.name.toLowerCase().includes(txt) ||
-        u.id.includes(txt) ||
-        u.role.toLowerCase().includes(txt) ||
-        u.registerDate.includes(txt);
-      const matchRole = this.selectedRole
-        ? u.role === this.selectedRole
+      const firstName = u.name.split(' ')[0].toLowerCase();
+      const nameMatches = !txt || firstName.startsWith(txt);
+      const roleMatches = this.selectedRole
+        ? u.role.includes(this.selectedRole)
         : true;
-      return matchText && matchRole;
+      return nameMatches && roleMatches;
     });
   }
 
-  // تحسب الحروف الأولى للافتار
   getInitials(name: string): string {
-    return name
-      .split(' ')
-      .map(part => part.charAt(0))
-      .join('')
-      .toUpperCase();
+    return name.split(' ').map(p => p.charAt(0)).join('').toUpperCase();
   }
 
-  editUser(user: any): void {
-    console.log('Edit user:', user);
+  openDeleteConfirm(user: User) {
+    this.userToDelete = user;
+    this.showDeleteConfirm = true;
   }
 
-  deleteUser(user: any): void {
-    console.log('Delete user:', user);
+  confirmDelete() {
+    if (this.userToDelete) {
+      this.usersData.deleteUser(this.userToDelete.id);
+    }
+    this.cancelDelete();
   }
+
+  cancelDelete() {
+    this.showDeleteConfirm = false;
+    this.userToDelete = null;
+  }
+
+  openEdit(user: User) {
+    this.userToEdit = { ...user };
+    this.editRoles = [...user.role]; // ← نسخ الأدوار كمصفوفة
+    this.showEditModal = true;
+  }
+
+  saveEdit() {
+    if (!Array.isArray(this.editRoles) || this.editRoles.length === 0) {
+      alert('اختر دور واحد على الأقل');
+      return;
+    }
+
+    const allValid = this.editRoles.every(r => this.roles.includes(r));
+    if (!allValid) {
+      alert('الدور غير صالح! اختر دور موجود.');
+      return;
+    }
+
+    if (this.userToEdit) {
+      const updated: User = {
+        ...this.userToEdit,
+        role: this.editRoles
+      };
+      this.usersData.updateUser(updated);
+    }
+
+    this.cancelEdit();
+  }
+
+  cancelEdit() {
+    this.showEditModal = false;
+    this.userToEdit = null;
+    this.editRoles = [];
+  }
+
+  addUser(user: User) {
+    const d = new Date();
+    const dd = String(d.getDate()).padStart(2, '0');
+    const mm = String(d.getMonth() + 1).padStart(2, '0');
+    const yy = String(d.getFullYear()).slice(-2);
+    const registerDate = `${dd}/${mm}/${yy}`;
+
+    this.usersData.addUser({
+      ...user,
+      registerDate
+    });
+  }
+
+ toggleRole(role: string) {
+  const index = this.editRoles.indexOf(role);
+  if (index > -1) {
+    this.editRoles.splice(index, 1); // احذف الدور
+  } else {
+    this.editRoles.push(role);       // أضف الدور
+  }
+}
+
+
 }
