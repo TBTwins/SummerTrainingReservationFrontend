@@ -1,1 +1,27 @@
-<p>card-list works!</p>
+
+<div class="card-container">
+
+@if (reservation().length >0) {
+
+
+
+
+    @for (rreservationes of reservation(); track rreservationes.id) {
+          <app-res-upcoming [rreservationes]="rreservationes" />
+          }
+    
+
+
+
+
+
+}@else {
+
+    <h2  class="no-reservations-text"> لا توجد حجوزات قائمة</h2>
+    
+}
+
+
+
+
+</div>

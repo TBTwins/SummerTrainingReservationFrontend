@@ -5,10 +5,13 @@ import { Header } from './header/header';
 import { Footer } from './footer/footer';
 import { loginComponent } from './login/loginComponent';
 import { Table } from './table/table';
+import { ActionButton } from './action-button/action-button';
+import { Report } from './report/report';
+import { SearchBar } from './search-bar/search-bar';
 import { CreateUserComponent } from './create-user/create-user';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,CreateUserComponent
+  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
 
   ],
   templateUrl: './app.html',
