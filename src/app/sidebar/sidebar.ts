@@ -15,7 +15,9 @@ export class Sidebar {
 assign(){
 this.router.navigate(['/appointmets']);
 }
-
+homepage(){
+  this.router.navigate(['/TSdashboard']);
+  }
 logout(){
   this.router.navigate(['/']);
   }

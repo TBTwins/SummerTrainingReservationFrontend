@@ -43,7 +43,11 @@ export class CardList {
   { id: 18, title: 'MySQL و PostgreSQL', date: new Date('2025-08-11'), stock: 9 },
   { id: 19, title: 'MongoDB عملياً', date: new Date('2025-07-27'), stock: 4 },
   { id: 20, title: 'واجهات GraphQL', date: new Date('2025-09-01'), stock: 5 },
-]);
+]
+);
+
+
+
   
 
 
@@ -55,3 +59,8 @@ export class CardList {
 
 
 }
+
+
+
+
+
