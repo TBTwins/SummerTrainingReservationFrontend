@@ -1,0 +1,50 @@
+<div class="box" dir="rtl">
+  <div class="mb-3">
+    <label for="building" class="form-label">معرف المبنى <span style="color: red;">*</span></label>
+    <select [(ngModel)]="selectedBuilding" id="building" class="form-control">
+      <option value="">-- الرجاء اختيار المبنى --</option>
+      <option value="47">المبنى رقم 47</option>
+      <option value="55">المبنى رقم 55</option>
+      <option value="81">المبنى رقم 81</option>
+    </select>
+  </div>
+
+  <div class="mb-4 d-flex justify-content-around">
+    <label><input type="radio" name="action" value="add" [(ngModel)]="selectedAction"> إضافة قاعة</label>
+    <label><input type="radio" name="action" value="delete" [(ngModel)]="selectedAction"> حذف قاعة</label>
+    <label><input type="radio" name="action" value="edit" [(ngModel)]="selectedAction"> تعديل قاعة</label>
+  </div>
+
+  <div *ngIf="selectedAction === 'add'" class="form-box">
+    <h5>إضافة قاعة</h5>
+    <input class="form-control mb-2" placeholder="اسم القاعة">
+    <input class="form-control mb-2" placeholder="رقم الطابق">
+    <input class="form-control mb-2" placeholder="سعة القاعة">
+    <button class="btn btn-success" (click)="handleRequest()">إرسال طلب بالإضافة</button>
+  </div>
+
+  <div *ngIf="selectedAction === 'delete'" class="form-box">
+    <h5>حذف قاعة</h5>
+    <input class="form-control mb-2" placeholder="اسم القاعة المراد حذفها">
+    <button class="btn btn-danger" (click)="handleRequest()">إرسال طلب بالحذف</button>
+  </div>
+
+  <div *ngIf="selectedAction === 'edit'" class="form-box">
+    <h5>تعديل قاعة</h5>
+    <input class="form-control mb-2" placeholder="اسم القاعة">
+    <input class="form-control mb-2" placeholder="رقم الطابق الجديد">
+    <input class="form-control mb-2" placeholder="سعة القاعة الجديدة">
+    <button class="btn btn-primary" (click)="handleRequest()">إرسال طلب بالتعديل</button>
+  </div>
+
+
+  <div *ngIf="successMessage" class="alert alert-success text-center mt-4">
+  {{ successMessage }}
+  </div>
+
+   <div *ngIf="isSubmitted" class="alert alert-info mt-3 text-center">
+    ✅ تم إرسال الطلب، سيتم إشعارك في حال تم التنفيذ...
+  </div>
+
+
+</div>
