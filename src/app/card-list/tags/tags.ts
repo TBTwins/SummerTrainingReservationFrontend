@@ -3,12 +3,8 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-tags',
   imports: [],
-  template: `
-    <p>
-      tags works!
-    </p>
-  `,
-  styles: ``
+  templateUrl: `./tags.html`,
+  styleUrl: `./tags.css`
 })
 export class Tags {
 

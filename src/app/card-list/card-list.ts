@@ -14,42 +14,8 @@ export type rreservationes = {
 @Component({
   selector: 'app-card-list',
   imports: [ResUpcoming],
-  template: `
-    <div class="card-container">
-
-
-@for (rreservationes of reservation(); track rreservationes.id) {
-      <app-res-upcoming [rreservationes]="rreservationes" />
-      }
-
-    </div>
-  `,
-  styles: `
-  
-.card-container {
-  width: 100%;
-  max-width: 1200px;
-  height: 250px;
-  margin: 0 auto;
-  padding: 20px;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap; /* ❌ disable wrapping */
-  gap: 16px;
-  justify-content: flex-start;
-  align-items: flex-start;
-  overflow-x: auto;
-   /* ✅ scroll horizontally */
-  background-color: #f9f9f9;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  scroll-behavior: smooth;
-  
-}
-
-
-  
-  `
+  templateUrl: './card-list.html',
+  styleUrl: './card-list.css'
 })
 export class CardList {
 

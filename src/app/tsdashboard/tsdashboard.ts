@@ -6,6 +6,8 @@ import { CardList } from '../card-list/card-list';
 import { CommonModule } from '@angular/common';
 import { Notification } from '../notification/notification';
 import { Sidebar } from '../sidebar/sidebar';
+import { report } from 'node:process';
+import { Report } from '../report/report';
 
 @Component({
   selector: 'app-tsdashboard',
