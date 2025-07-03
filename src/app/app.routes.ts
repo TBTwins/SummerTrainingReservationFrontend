@@ -10,7 +10,7 @@ import { CreateNewRole } from './create-new-role/create-new-role';
 //import { Appointments } from './appointments/appointments';
 
 export const routes: Routes = [
-    {path:'', redirectTo:'splash', pathMatch:'full'},
+
     {path:'login', component: loginComponent},
     {path: 'splash', component:Splash},
     {path: 'TSdashboard', component:TSdashboard},
@@ -18,6 +18,8 @@ export const routes: Routes = [
     {path: 'table', component:Table},
     {path: 'actionbutton', component:ActionButton},
      {path: 'cards' , component: CardList , pathMatch: 'full'},
-     {path: 'createnewrole',component:CreateNewRole, pathMatch: 'full'}
+     {path: 'createnewrole',component:CreateNewRole, pathMatch: 'full'},
+    {path:'', redirectTo:'splash', pathMatch:'full'},
+    {path: 'ShowUsers', component:Table},
     //{path: 'appointmets', component: Appointments}
 ];

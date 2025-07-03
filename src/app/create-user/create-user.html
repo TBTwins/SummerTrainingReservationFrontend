@@ -1,0 +1,44 @@
+<form class="create-form" (ngSubmit)="onSubmit()">
+
+  <div class="left">
+    <fieldset>
+      <legend><span class="required">*</span> الدور</legend>
+      <div class="role-option" *ngFor="let r of availableRoles">
+        <input
+          type="checkbox"
+          [id]="r"
+          [value]="r"
+          (change)="toggleRole(r)"
+          [checked]="roles.includes(r)"
+        />
+        <label [for]="r">{{ r }}</label>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="right">
+    <div class="form-group">
+      <label><span class="required">*</span> الرقم الجامعي</label>
+      <input type="text" [(ngModel)]="id" name="id" required />
+    </div>
+    <div class="form-group">
+      <label><span class="required">*</span> الاسم</label>
+      <input type="text" [(ngModel)]="name" name="name" required />
+    </div>
+    <div class="form-group">
+      <label><span class="required">*</span> رقم الجوال</label>
+      <input type="text" [(ngModel)]="mobile" name="mobile" required />
+    </div>
+    <div class="form-group">
+      <label><span class="required">*</span> الإيميل</label>
+      <input type="email" [(ngModel)]="email" name="email" required />
+    </div>
+    <div class="form-group">
+      <label><span class="required">*</span> المهنة</label>
+      <input type="text" [(ngModel)]="profession" name="profession" required />
+    </div>
+
+    <button type="submit" class="submit-btn">تسجيل</button>
+  </div>
+
+</form>

@@ -1,4 +1,12 @@
-/* 1) مركزية المكون */
+/* رمز عام لكل الـ SVG */
+.icon {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+  fill: none;
+}
+
+/* 1) مركزية المكوّن */
 .wrapper {
   display: flex;
   justify-content: center;
@@ -15,46 +23,37 @@
   overflow: hidden;
 }
 
-/* 3) شريط الفلترة والبحث */
+/* 3) شريط الفلترة + البحث */
 .actions {
   display: flex;
   align-items: center;
   padding: 16px;
   background: #fafafa;
   border-bottom: 1px solid #eee;
-  direction: ltr; /* زر اليمين لصندوق البحث، زر الشمال للفلترة */
+  direction: ltr;
 }
-
 .filter-btn {
   display: flex;
   align-items: center;
-  background: #f0f0f0;
-  border: none;
+  background: #fff;
+  border: 1px solid #ccc;
   border-radius: 4px;
   padding: 8px 12px;
   font-size: 14px;
   cursor: pointer;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
   margin-right: 12px;
 }
 .filter-btn .icon {
-  width: 16px;
-  height: 16px;
-  margin-right: 6px;
   stroke: #555;
+  margin-right: 6px;
 }
-
-/* قائمة الأدوار */
 .role-filter select {
   padding: 6px 8px;
   font-size: 14px;
   border: 1px solid #ccc;
   border-radius: 4px;
 }
-
-/* صندوق البحث */
 .search {
-  position: relative;
   margin-left: auto;
 }
 .search input {
@@ -65,17 +64,7 @@
   padding: 0 12px;
   font-size: 14px;
   outline: none;
-  direction: rtl; /* نص عربي RTL */
-}
-.search-icon {
-  position: absolute;
-  right: 12px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 16px;
-  height: 16px;
-  stroke: #777;
-  pointer-events: none;
+  direction: rtl;
 }
 
 /* 4) تنسيق الجدول */
@@ -83,7 +72,7 @@ table {
   width: 100%;
   border-collapse: collapse;
   font-family: sans-serif;
-  direction: rtl; /* يجعل الأعمدة تبدأ من اليمين */
+  direction: rtl;
 }
 thead {
   background: #ececec;
@@ -109,7 +98,7 @@ tbody td {
   text-align: right;
 }
 
-/* خلية الاسم + أفاتار */
+/* خلية الاسم + الأفاتار */
 .name-cell {
   display: flex;
   align-items: center;
@@ -128,7 +117,7 @@ tbody td {
   font-size: 12px;
 }
 
-/* أزرار الإجراء */
+/* أزرار الإجراءات */
 .actions-cell {
   display: flex;
   align-items: center;
@@ -142,19 +131,61 @@ tbody td {
   transition: background 0.2s;
   margin-right: 6px;
 }
-.actions-cell .edit-btn:hover {
-  background: #e6f7ff;
-}
-.actions-cell .delete-btn:hover {
-  background: #ffe6e6;
-}
 .edit-btn .icon {
-  width: 16px;
-  height: 16px;
   stroke: #1e88e5;
 }
 .delete-btn .icon {
-  width: 16px;
-  height: 16px;
   stroke: #e53935;
+}
+.edit-btn:hover {
+  background: #e6f7ff;
+}
+.delete-btn:hover {
+  background: #ffe6e6;
+}
+
+/* 5) خلفية المودال */
+.modal-overlay {
+  position: fixed;
+  top:    0;
+  left:   0;
+  right:  0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+/* صندوق المودال الجديد */
+.custom-modal {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  min-width: 300px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  z-index: 10001;
+}
+
+/* أزرار داخل المودال */
+.modal-actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-around;
+}
+.modal-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.modal-actions button:first-child {
+  background: #e53935;
+  color: #fff;
+}
+.modal-actions button:last-child {
+  background: #ccc;
+  color: #000;
 }

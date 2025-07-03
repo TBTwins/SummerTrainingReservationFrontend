@@ -1,9 +1,11 @@
+
 .main-header {
   background: linear-gradient(to top,#d3d0d0,#f5f5f5); /* رصاصي فاتح */
   padding: 20px 0;
   text-align: center;
   border-bottom: 1px solid #ccc;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
   position: fixed;
   top: 0;
   right: 120px;
@@ -14,6 +16,16 @@
 .main-header h1 {
   margin: 0;
   font-size: 26px;
-  color: #222; /* لون أسود تقريباً */
+  color: #222;
   font-weight: bold;
 }
+
+/* هذا العنصر الوهمي يحجز المساحة أسفل header */
+.main-header::after {
+  content: "";
+  display: block;
+  height: 8px; /* اضبطه حسب ارتفاع header الفعلي */
+}
+
+
+

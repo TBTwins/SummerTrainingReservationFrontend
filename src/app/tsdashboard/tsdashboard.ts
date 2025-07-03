@@ -3,6 +3,7 @@ import { Router } from '@angular/router';
 import { Sidebar } from '../sidebar/sidebar';
 import { Report } from "../report/report";
 import { CardList } from '../card-list/card-list';
+
 import { CommonModule } from '@angular/common';
 import { Notification } from '../notification/notification';
 import { report } from 'node:process';
