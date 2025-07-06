@@ -1,10 +1,44 @@
 .notifications-box{
-    width: 350px;
+    width: 100%;
+    max-width: 350px;
+    min-width: 220px;
     height: 400px;
     margin-top: 10px;
     font-weight: bold;
-    font-family:'Times New Roman', Times, serif
+    font-family:'Times New Roman', Times, serif;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
 }
+
+@media (max-width: 767px) {
+  .notifications-box {
+    width: 100vw;
+    max-width: 100vw;
+    min-width: 0;
+    height: auto;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+    box-sizing: border-box;
+  }
+  .panel-header,
+  .notification-body {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+  .notification {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 10px 0 !important;
+    box-sizing: border-box;
+  }
+}
+
 .panel-header{
     width: 350px;
     height: 40px;

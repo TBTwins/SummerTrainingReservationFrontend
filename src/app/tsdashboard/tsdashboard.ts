@@ -8,11 +8,13 @@ import { CommonModule } from '@angular/common';
 import { Notification } from '../notification/notification';
 import { report } from 'node:process';
 import { ActionButton } from '../action-button/action-button';
+import { Header } from "../header/header";
+import { Footer } from "../footer/footer";
 
 
 @Component({
   selector: 'app-tsdashboard',
-  imports: [CommonModule,CardList,Notification,Sidebar,Report,ActionButton],
+  imports: [CommonModule, CardList, Notification, Sidebar, Report, ActionButton, Header, Footer],
   templateUrl: './tsdashboard.html',
   styleUrl: './tsdashboard.css'
 })

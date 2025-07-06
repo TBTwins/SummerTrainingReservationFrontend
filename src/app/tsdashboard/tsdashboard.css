@@ -22,7 +22,7 @@
 }
 
 .movable-box {
-  position: fixed;
+  /* position: fixed; */
   top: 20vh;          /* 10% from top of viewport */
   left: 30vw;          /* 5% from left of viewport */
   width: 80vw;        /* 80% of viewport width */
@@ -34,6 +34,40 @@
   box-sizing: border-box;
   transition: width 0.3s ease;
 }
+.notification-box {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  text-align: right;
+  /* Remove float */
+}
 
-
-
+@media (max-width: 767px) {
+  .movable-box {
+    position: static;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0 !important;
+    margin: 0 auto !important;
+    height: auto !important;
+    padding-left: 12px;
+    padding-right: 12px;
+    box-sizing: border-box;
+  }
+  .dashboard {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .notification-box {
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding-left: 12px;
+    padding-right: 12px;
+    box-sizing: border-box;
+  }
+}
