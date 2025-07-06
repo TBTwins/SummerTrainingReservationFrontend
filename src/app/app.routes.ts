@@ -9,6 +9,7 @@ import { CardList } from './card-list/card-list';
 import { CreateNewRole } from './create-new-role/create-new-role';
 import { Header } from './header/header';
 import { ClassManagement } from './addClasses/addClasses';
+import { Reserve } from './reserve/reserve';
 //import { Appointments } from './appointments/appointments';
 
 export const routes: Routes = [
@@ -16,13 +17,14 @@ export const routes: Routes = [
     {path:'login', component: loginComponent},
     {path: 'splash', component:Splash},
     {path: 'TSdashboard', component:TSdashboard},
-       {path: 'searchv1', component:SearchBar},
+    {path: 'searchv1', component:SearchBar},
     {path: 'table', component:Table},
     {path: 'actionbutton', component:ActionButton},
     {path: 'header', component:Header},
     {path: 'addClasses', component:ClassManagement},
     {path: 'cards' , component: CardList , pathMatch: 'full'},
-     {path: 'createnewrole',component:CreateNewRole, pathMatch: 'full'},
+    {path: 'createnewrole',component:CreateNewRole, pathMatch: 'full'},
+    { path: 'reserve', component: Reserve },
     {path:'', redirectTo:'splash', pathMatch:'full'},
     {path: 'ShowUsers', component:Table},
     //{path: 'appointmets', component: Appointments}
