@@ -1,69 +1,75 @@
 .reservation-grid {
-  width: 40em;
-  height: 15em;
+  width: 32em;              /* Shrunk from 40em */
+  height: 12em;             /* Shrunk from 15em */
   max-width: 100%;
-  padding: 12px;
+  padding: 8px;             /* Less padding */
   background: #ffffff;
   border: 1px solid #dee2e6;
   border-radius: 6px;
   box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
   font-family: 'Segoe UI', sans-serif;
- display: grid;
+  display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: repeat(4, 1fr);
-  gap: 10px;
-  margin: 0px ;
+  gap: 4px;                /* Smaller gap */
+  margin: 0;
+  overflow-y: hidden;
 }
 
+/* Smaller paragraph font and margins */
 .details p {
-  font-size: 14px;
-  margin: 4px 0;
-  margin-right: 8px;
+  font-size: 12px;         /* ↓ from 14px */
+  margin: 2px 0;
+  margin-right: 6px;
 }
 
+/* Adjust building-info spacing */
 .building-info {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: flex-start;
-  gap: 6px;
+  gap: 4px;
   border-left: 1px solid #ddd;
-  padding-left: 8px;
+  padding-left: 6px;
 }
 
+/* Shrink icon section */
 .icon-title {
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin-bottom: 6px;
+  gap: 6px;
+  margin-bottom: 4px;
 }
 
 .icon {
-  font-size: 28px;
-  width: 36px;
-  height: 36px;
+  font-size: 22px;          /* ↓ from 28px */
+  width: 28px;              /* ↓ from 36px */
+  height: 28px;
   display: inline-block;
 }
 
+/* Heading shrink */
 .building-info h3 {
   margin: 0;
-  font-size: 1rem;
+  font-size: 0.875rem;      /* ↓ from 1rem */
   font-weight: bold;
 }
 
 .building-info p {
-  margin: 2px 0;
-  font-size: 0.875rem;
+  margin: 1px 0;
+  font-size: 0.75rem;       /* ↓ from 0.875rem */
   color: #444;
 }
 
+/* Button size & padding reduced */
 .action-button {
   background-color: #11644e;
   color: white;
   border: none;
   border-radius: 4px;
-  padding: 6px 12px;
-  font-size: 0.875rem;
+  padding: 4px 8px;         /* ↓ from 6px 12px */
+  font-size: 0.75rem;       /* ↓ from 0.875rem */
   cursor: pointer;
   width: 100%;
   max-width: 100%;
@@ -87,6 +93,6 @@
 .button-group {
   display: flex;
   flex-direction: row;
-  gap: 8px;
-  margin-top: 8px;
+  gap: 6px;                 /* ↓ from 8px */
+  margin-top: 6px;          /* ↓ from 8px */
 }

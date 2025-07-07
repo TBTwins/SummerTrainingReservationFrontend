@@ -129,17 +129,28 @@ export class TestViewSaeed {
       title: 'أساسيات أنجولار',
       date: new Date('2025-07-01'),
       stock: 10,
-    }, {
-      id: 2,
-      title: 'أساسيات أنجولار',
-      date: new Date('2025-07-01'),
-      stock: 10,
+    },
+    
+    
+    {
+      id: 16,
+      title: 'علم البيانات مع R',
+      date: new Date('2025-05-30'),
+      stock: 6,
+    },
+    { id: 17, title: 'PHP للويب', date: new Date('2025-07-05'), stock: 8 },
+    {
+      id: 18,
+      title: 'MySQL و PostgreSQL',
+      date: new Date('2025-08-11'),
+      stock: 9,
     },
     
   ]);
 
 
 
+  empty  = signal<rreservationes[]>([ ]);
 
 
 
