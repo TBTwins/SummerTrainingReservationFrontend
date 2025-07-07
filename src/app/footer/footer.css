@@ -1,11 +1,11 @@
 
-
 .footer {
-  width:100wv;
+  position: relative;    /* Add this */
+  width: 100%;
   margin: 0;
   box-sizing: border-box;
   display: flex;
-  justify-content: space-between;  
+  justify-content: space-between;
   align-items: center;
   padding: 0.5rem 1rem;
   font-size: 0.85rem;
@@ -13,14 +13,20 @@
   background-color: rgba(85, 85, 85, 0.08);
   direction: rtl;
   flex-wrap: wrap;
+  z-index: 99;
 }
 .footer-text {
-  padding-top: 5px; 
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  padding-top: 5px;
+  text-align: center;
+  width: max-content;
 }
-
 .footer-right {
   display: flex;
   align-items: center;
+  text-align:center;
 }
 
 .footer-left {

@@ -1,4 +1,11 @@
-<aside class="sidebar">
+<button 
+  class="hamburger-btn" 
+  (click)="toggleSidebar()" 
+  aria-label="Open sidebar"
+>
+  &#9776;
+</button>
+<aside class="sidebar" [class.show]="sidebarOpen">
     <img src="logo.png" alt="شعار الجامعة" class="logo">
     <div class="user-box">
       <p class="name">حسين القرني</p>
@@ -7,28 +14,42 @@
       </button>
     </div>
     <nav class="nav-menu">
-      <button routerLink="/dashboard" class="nav-item">الصفحة الرئيسية</button>
-        <div *ngFor="let UserRole of UserRoles">
-            <div *ngIf="UserRole === 'SystemManager'">
-              <button routerLink="/dashboard" class="nav-item">إدارة المستخدمين</button>
-              <button routerLink="/dashboard" class="nav-item">إدارة الحجوزات</button>
-              <button routerLink="/dashboard" class="nav-item">إدارة المرافق</button>
-              <button routerLink="/dashboard" class="nav-item">إدارة الطلبات</button>
-            </div>
-          
-            <div *ngIf="UserRole === 'TechnicalManager'">
-              <button routerLink="/dashboard" class="nav-item">إدارة التعيينات</button>
-              <button routerLink="/dashboard" class="nav-item">إدارة التقارير</button>
-            </div>
-          
-            <div *ngIf="UserRole === 'Instructor'">
-              <button routerLink="/dashboard" class="nav-item">الحجوزات</button>
-            </div>
-          
-            <div *ngIf="UserRole === 'Technical'">
-              <button routerLink="/dashboard" class="nav-item">التعيينات</button>
-            </div>
-        </div>
+      <button (click)="homepage()" class="nav-item">
+        <span class="material-symbols-outlined">home</span>
+        الصفحة الرئيسية
+      </button>
+      <button *ngIf="UserRoles.includes('SystemManager')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">manage_accounts</span>
+        إدارة المستخدمين
+      </button>
+      <button *ngIf="UserRoles.includes('SystemManager')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">calendar_today</span>
+        إدارة الحجوزات
+      </button>
+      <button *ngIf="UserRoles.includes('SystemManager')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">location_city</span>
+        إدارة المرافق
+      </button>
+      <button *ngIf="UserRoles.includes('SystemManager')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">assignment</span>
+        إدارة الطلبات
+      </button>
+      <button *ngIf="UserRoles.includes('TechnicalManager')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">work_outline</span>
+        إدارة التعيينات
+      </button>
+      <button *ngIf="UserRoles.includes('TechnicalManager')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">bar_chart</span>
+        إدارة التقارير
+      </button>
+      <button *ngIf="UserRoles.includes('Instructor')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">event</span>
+        الحجوزات
+      </button>
+      <button *ngIf="UserRoles.includes('Technical')" routerLink="/dashboard" class="nav-item">
+        <span class="material-symbols-outlined">assignment_ind</span>
+        التعيينات
+      </button>
     </nav>
   </aside>
 

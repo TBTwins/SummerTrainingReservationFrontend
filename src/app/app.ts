@@ -8,10 +8,16 @@ import { Table } from './table/table';
 import { ActionButton } from './action-button/action-button';
 import { Report } from './report/report';
 import { SearchBar } from './search-bar/search-bar';
+import { CreateUserComponent } from './create-user/create-user';
+import { ClassManagement } from './addClasses/addClasses';
+import { FormsModule } from '@angular/forms';
+
 import { Status } from './status/status';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,Status],
+  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
+
+  ,ClassManagement,FormsModule,Status],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
