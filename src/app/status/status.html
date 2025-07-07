@@ -1,0 +1,22 @@
+<!-- Overlay visible when `visible` is true -->
+<div class="overlay" *ngIf="visible">
+  <div class="status-modal">
+    <!-- 1) Loading -->
+    <ng-container *ngIf="type === 'loading'">
+      <div class="spinner"></div>
+      <p class="status-text">يتم العمل على ذلك</p>
+    </ng-container>
+
+    <!-- 2) Success -->
+    <ng-container *ngIf="type === 'success'">
+      <div class="icon success-icon">✓</div>
+      <p class="status-text">تم إنشاء عضـو</p>
+    </ng-container>
+
+    <!-- 3) Error -->
+    <ng-container *ngIf="type === 'error'">
+      <div class="icon error-icon">✗</div>
+      <p class="status-text">خطأ</p>
+    </ng-container>
+  </div>
+</div>

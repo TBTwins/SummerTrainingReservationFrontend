@@ -6,17 +6,24 @@ import { CommonModule } from '@angular/common';
   selector: 'app-sidebar',
   imports: [CommonModule],
   templateUrl: './sidebar.html',
-  styleUrl: './sidebar.css'
+  styleUrls: ['./sidebar.css'] // <-- Changed to styleUrls (plural)
 })
 export class Sidebar {
   UserRoles:string[] = ['SystemManager','Technical'];
+  sidebarOpen = false;
+
   constructor(private router:Router){}
   
-assign(){
-this.router.navigate(['/appointmets']);
-}
-
-logout(){
-  this.router.navigate(['/']);
+  assign(){
+    this.router.navigate(['/appointmets']);
+  }
+  homepage(){
+    this.router.navigate(['/TSdashboard']);
+  }
+  logout(){
+    this.router.navigate(['/']);
+  }
+  toggleSidebar() {
+    this.sidebarOpen = !this.sidebarOpen;
   }
 }

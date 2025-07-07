@@ -1,0 +1,19 @@
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index:1000; }
+.status-modal {
+  background: #fff;
+  width: 200px;               /* fixed width */
+  height: 200px;              /* fixed height */
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;     /* center content vertically */
+}
+.spinner { border:6px solid #f3f3f3; border-top:6px solid #444; border-radius:50%; width:60px; height:60px; animation:spin 1s linear infinite; margin-bottom:20px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.icon { font-size:60px; margin-bottom:20px; }
+.success-icon { color:#28a745; }
+.error-icon { color:#dc3545; }
+.status-text { font-size:18px; font-weight:bold; }

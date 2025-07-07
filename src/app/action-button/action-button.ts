@@ -8,6 +8,6 @@ import { Component } from '@angular/core';
   styleUrl: './action-button.css'
 })
 export class ActionButton {
-  UserRoles:string[] = ['SystemManager','Technical','TechnicalManager','Instructor'];
+  UserRoles:string[] = ['Instructor'];
 
 }
