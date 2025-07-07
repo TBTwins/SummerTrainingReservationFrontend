@@ -1,27 +1,22 @@
+<div class="card-container" dir="rtl">
+  @if (items.length >0 ) {
+    @for (item of items ; track item.id)   {
+      @switch (typeFlag) {
+        
+        @case ('instructor-reservation-upcoming') {
+          <app-res-upcoming [rreservationes]="item" />
+        }
+        @case ('support-reservation-upcoming') {
+          <app-support-reservation-card-list [rreservationes]="item" />
+        }
 
-<div class="card-container">
-
-@if (reservation().length >0) {
-
-
-
-
-    @for (rreservationes of reservation(); track rreservationes.id) {
-          <app-res-upcoming [rreservationes]="rreservationes" />
-          }
-    
-
-
-
+        
 
 
-}@else {
-
-    <h2  class="no-reservations-text"> لا توجد حجوزات قائمة</h2>
-    
-}
-
-
-
-
+       
+      }
+    }
+  } @else {
+    <h2 class="no-data-text">لا توجد بيانات</h2>
+  }
 </div>

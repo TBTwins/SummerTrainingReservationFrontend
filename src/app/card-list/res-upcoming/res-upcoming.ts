@@ -1,9 +1,10 @@
 import { Component, inject, input, signal } from '@angular/core';
-import { rreservationes } from '../card-list';
+
 import { CommonModule } from '@angular/common';
 import { Modal } from "../../shared/modal/modal";
 import {Dialog, DIALOG_DATA, DialogModule} from '@angular/cdk/dialog';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { rreservationes } from '../../test-view-saeed/test-view-saeed';
 
 
 

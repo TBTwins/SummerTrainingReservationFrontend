@@ -11,6 +11,7 @@ import { Header } from './header/header';
 import { ClassManagement } from './addClasses/addClasses';
 import { Reserve } from './reserve/reserve';
 import { Status } from './status/status';
+import { TestViewSaeed } from './test-view-saeed/test-view-saeed';
 //import { Appointments } from './appointments/appointments';
 
 export const routes: Routes = [
@@ -29,5 +30,6 @@ export const routes: Routes = [
     { path: 'reserve', component: Reserve },
     {path:'', redirectTo:'splash', pathMatch:'full'},
     {path: 'ShowUsers', component:Table},
+    {path: 'testsaeed', component:TestViewSaeed},
     //{path: 'appointmets', component: Appointments}
 ];
