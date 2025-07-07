@@ -8,9 +8,10 @@ import { Table } from './table/table';
 import { ActionButton } from './action-button/action-button';
 import { Report } from './report/report';
 import { SearchBar } from './search-bar/search-bar';
+import { Status } from './status/status';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar],
+  imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,Status],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
