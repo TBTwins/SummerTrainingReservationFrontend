@@ -77,7 +77,7 @@ import { CommonModule } from '@angular/common';
   height: 45vh;
   background: #ffffff;
   
-  border: 1px solid #ccc;
+  border: 3px solid #ccc;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   max-width: 900px;
@@ -149,6 +149,15 @@ import { CommonModule } from '@angular/common';
   border: 2px solid #11644e;
   color: #11644e;
 }
+.action-button:hover {
+  background-color: #0e553f; /* Darker shade for hover */
+}
+
+.action-button.outline:hover {
+  background-color: #11644e;
+  color: white;
+}
+
 
 
 .button-group {
