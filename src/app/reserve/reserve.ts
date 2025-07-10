@@ -1,13 +1,16 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
+import { Sidebar } from '../sidebar/sidebar';
+import { Header } from "../header/header";
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { Footer } from "../footer/footer";
 
 
 @Component({
   selector: 'app-reserve',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, Sidebar, Header, Footer],
   templateUrl: './reserve.html',
   styleUrl: './reserve.css'
 })
