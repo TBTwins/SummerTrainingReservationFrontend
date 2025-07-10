@@ -11,13 +11,14 @@ import { SearchBar } from './search-bar/search-bar';
 import { CreateUserComponent } from './create-user/create-user';
 import { ClassManagement } from './addClasses/addClasses';
 import { FormsModule } from '@angular/forms';
-
+import { Reserve } from './reserve/reserve';
 import { Status } from './status/status';
+
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
 
-  ,ClassManagement,FormsModule,Status],
+  ,ClassManagement,FormsModule,Status, Reserve],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
