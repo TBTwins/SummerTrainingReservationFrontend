@@ -27,7 +27,7 @@ export const routes: Routes = [
     {path: 'status', component:Status},
     {path: 'cards' , component: CardList , pathMatch: 'full'},
     {path: 'createnewrole',component:CreateNewRole, pathMatch: 'full'},
-    { path: 'reserve', component: Reserve },
+    {path: 'reserve', component: Reserve},
     {path:'', redirectTo:'splash', pathMatch:'full'},
     {path: 'ShowUsers', component:Table},
     {path: 'testsaeed', component:TestViewSaeed},
