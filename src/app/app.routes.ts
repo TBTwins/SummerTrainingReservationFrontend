@@ -5,7 +5,8 @@ import { SharedLayoutComponent } from './layouts/shared-layout/shared-layout.com
 // import { SearchBar } from './search-bar/search-bar';
 // import { Splash } from './splash/splash';
 // import { Table } from './table/table';
-import { ActionButton } from './action-button/action-button';
+import { ActionButton } from './layouts/mastersite/homepage/action-button/action-button';
+import { Nawaftest } from './layouts/mastersite/homepage/nawaftest/nawaftest';
 // import { CardList } from './card-list/card-list';
 // import { CreateNewRole } from './create-new-role/create-new-role';
 // import { Header } from './layouts/header/header';
@@ -16,7 +17,14 @@ import { ActionButton } from './action-button/action-button';
 //import { Appointments } from './appointments/appointments';
 
 export const routes: Routes = [
-    {path: '', component: SharedLayoutComponent, children: []}
+    {
+    path: '',
+    component: SharedLayoutComponent,
+    children: [
+      { path: '', component: Nawaftest }
+      // other child routes here
+    ]
+  },
     // {path:'login', component: loginComponent},
     // {path: 'splash', component:Splash},
     // {path: 'TSdashboard', component:TSdashboard},
@@ -33,3 +41,4 @@ export const routes: Routes = [
     // {path: 'testsaeed', component:TestViewSaeed},
     // //{path: 'appointmets', component: Appointments}
 ];
+

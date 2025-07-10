@@ -106,6 +106,13 @@
     border-radius: 0;
     padding: 32px 0;
     z-index: 101;
+    overflow-y: auto;
+  }
+   body.sidebar-open {
+    overflow: hidden;
+    position: fixed;
+    width: 100vw;
+    height: 100vh; /* Add this */
   }
   .sidebar.show {
     right: 0;

@@ -25,6 +25,11 @@ export class AppSidebarComponent {
     this.router.navigate(['/']);
   }
   toggleSidebar() {
-    this.sidebarOpen = !this.sidebarOpen;
+   this.sidebarOpen = !this.sidebarOpen;
+  if (this.sidebarOpen) {
+    document.body.classList.add('sidebar-open');
+  } else {
+    document.body.classList.remove('sidebar-open');
+  }
   }
 }

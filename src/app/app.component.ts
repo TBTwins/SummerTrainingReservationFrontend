@@ -17,10 +17,11 @@ import { SharedLayoutModule } from "./layouts/shared-layout/shared-layout.module
 @Component({
   standalone: true,
   selector: 'app-root',
-  // imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
+  template: '<router-outlet></router-outlet>',
+    // imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
   templateUrl: './app.html',
   styleUrl: './app.css',
-  imports: [SharedLayoutModule]
+  imports: [SharedLayoutModule, RouterOutlet]
 })
 export class AppComponent {
   protected title = 'KAU-product';
