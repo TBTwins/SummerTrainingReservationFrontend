@@ -1,71 +1,37 @@
-.dashboard {
+.dashboard-layout {
   display: flex;
+  flex-direction: column;
   min-height: 100vh;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, system-ui;
 }
 
-/* الشريط الجانبي */
-.sidebar {
-  min-height: 100vh;
-  width: 250px;
-  background: linear-gradient(to bottom, #5D8C6D, #19261E);
-  color: white;
+/* Ensures the body fills remaining height */
+.dashboard-body {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 20px;
+  flex: 1;
+  overflow: hidden;
 }
 
-.logo {
-  width: 120px;
-  margin-bottom: 15px;
+app-sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  height: 100vh;
 }
 
-.user-box {
-  text-align: center;
-  margin-bottom: 30px;
-  background-color: #87a08f;
-  width: 210px;
-  border-radius: 8px;
-  border: 1px solid #5f5f5f;
-}
-
-.user-box .name {
-  font-weight: bold;
-  font-size: 18px;
-}
-
-.user-box .role {
-  font-size: 14px;
-}
-
-.nav-menu {
-  width: 100%;
-}
-
-.nav-item {
-  display: block;
-  padding: 10px;
-  color: white;
-  text-decoration: none;
-  margin-bottom: 5px;
-  margin-right: -10px;
-  background-color: #87a08f;
-  border-radius: 6px;
-  text-align: center;
-  width: 230px;
-  font-size: 18px;
-}
-
-.nav-item:hover {
-  background-color: rgb(163, 163, 163);
+app-header {
+  height: 70px;
+  flex-shrink: 0;
 }
 
 .main-content {
   flex-grow: 1;
   padding: 30px;
+  padding-top: 30px;
   background-color: #ffffff;
+  overflow-y: auto;
 }
+
+/* ========== FORM + ELEMENTS ========== */
 
 .next-appointment,
 .previous-appointments {
@@ -78,8 +44,7 @@
 .form-container {
   display: flex;
   justify-content: space-between;
-  margin-top: 40px;
-  padding-bottom: 160px;
+  padding-bottom: 10px;
 }
 
 .form-left {
@@ -125,6 +90,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
+  margin-top: 10px;
 }
 
 .room {
@@ -142,46 +108,45 @@
   border: 1px solid #ccc;
   background: #f9f9f9;
   border-radius: 10px;
+  font-size: 18px;
+}
+
+.form-right input[type="text"],
+.form-right input[type="date"],
+.form-right input[type="time"],
+.form-right input[type="number"],
+.form-right select {
+  padding: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
 }
 
 .form-right input[type="text"] {
   width: 40%;
   max-width: 350px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right input[type="date"] {
   width: 40%;
   max-width: 350px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right input[type="time"] {
   width: 25%;
   max-width: 200px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right input[type="number"] {
   width: 30%;
   max-width: 200px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right select {
   width: 35%;
   max-width: 300px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .radio-group {
@@ -190,10 +155,18 @@
   margin-bottom: 10px;
 }
 
+.radio-group label {
+  margin-left: 15px;
+}
+
 .time-range {
   display: flex;
   align-items: center;
   gap: 5px;
+}
+
+.time-range input {
+  margin: 0 5px;
 }
 
 .required-asterisk {
@@ -201,31 +174,21 @@
   margin-right: 3px;
 }
 
-.time-range input {
-  margin: 0 5px;
-}
-
-.radio-group label {
-  margin-left: 15px;
-}
-
-
-/* Validation states */
+/* ❗ Validation feedback */
 input.ng-invalid.ng-touched,
 select.ng-invalid.ng-touched {
   border: 1px solid red;
   background-color: #ffe6e6;
 }
 
-/* ✅ Prevent layout shifting when error appears */
 .error-message {
   color: red;
   font-size: 13px;
   margin-top: 5px;
-  min-height: 16px; /* Reserve space */
+  min-height: 16px;
 }
 
-
+/* Group styling */
 .form-group {
   margin-bottom: 20px;
   display: flex;
@@ -245,14 +208,7 @@ select.ng-invalid.ng-touched {
   border: 1px solid #ccc;
 }
 
-.error-message {
-  color: red;
-  font-size: 13px;
-  min-height: 18px; /* reserve space */
-  margin-top: 4px;
-}
-
-
+/* Room selector toggle */
 .building-header {
   background-color: #3f5946;
   color: white;
@@ -268,13 +224,6 @@ select.ng-invalid.ng-touched {
 
 .building-header:hover {
   background-color: #65846e;
-}
-
-.room-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-  margin-top: 10px;
 }
 
 .arrow {
