@@ -1,14 +1,15 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 
 @Component({
+    standalone: false,  // this is now required when using NgModule
+
   selector: 'app-sidebar',
-  imports: [CommonModule],
   templateUrl: './sidebar.html',
   styleUrls: ['./sidebar.css'] // <-- Changed to styleUrls (plural)
 })
-export class Sidebar {
+export class AppSidebarComponent {
   UserRoles:string[] = ['SystemManager','Technical'];
   sidebarOpen = false;
 

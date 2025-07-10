@@ -5,7 +5,7 @@ import { UsersDataService, User } from '../users-data';
 
 @Component({
   selector: 'app-create-user',
-  standalone: true,
+  standalone: false,
   imports: [CommonModule, FormsModule],
   templateUrl: './create-user.component.html',
   styleUrls: ['./create-user.component.css']

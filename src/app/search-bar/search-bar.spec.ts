@@ -8,7 +8,7 @@ describe('SearchBar', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      // Because SearchBar is standalone: true, we import it directly
+      // Because SearchBar is standalone: false, we import it directly
       imports: [SearchBar]
     }).compileComponents();
 

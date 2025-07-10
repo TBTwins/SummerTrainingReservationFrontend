@@ -4,9 +4,9 @@ import { FormsModule } from '@angular/forms';
 
 
 @Component({
-  standalone: true,
+  standalone: false,
   selector: 'app-class-management',
-  imports: [FormsModule,CommonModule],
+  // imports: [FormsModule,CommonModule],
   templateUrl: './addClasses.html',
   styleUrl: './addClasses.css'
 })

@@ -11,7 +11,7 @@ import {
 
 @Component({
   selector: 'app-search-bar',
-  standalone: true,
+  standalone: false,
   templateUrl: './search-bar.html',
   styleUrls: ['./search-bar.css']
 })
