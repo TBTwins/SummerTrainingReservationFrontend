@@ -1,28 +1,24 @@
-// import { Component } from '@angular/core';
-// import { Router } from '@angular/router';
-// // import { Sidebar } from '../layouts/sidebar/sidebar';
-// import { Report } from "../report/report";
-// // import { CardList } from '../card-list/card-list';
+import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
-// import { CommonModule } from '@angular/common';
-// import { Notification } from '../notification/notification';
-// import { report } from 'node:process';
-// import { ActionButton } from '../action-button/action-button';
+import { CommonModule } from '@angular/common';
+import { Notification } from '../notification/notification';
+import { ActionButton } from '../action-button/action-button';
+import { SharedLayoutModule } from '../../../shared-layout/shared-layout.module';
 
 
+@Component({
+  selector: 'app-tsdashboard',
+  imports: [CommonModule, Notification, ActionButton, SharedLayoutModule],
+  templateUrl: './tsdashboard.html',
+  styleUrls: ['./tsdashboard.css']
+})
+export class TSdashboard {
 
-// @Component({
-//   selector: 'app-tsdashboard',
-//   imports: [CommonModule, CardList, Notification, Report, ActionButton],
-//   templateUrl: './tsdashboard.html',
-//   styleUrl: './tsdashboard.css'
-// })
-// export class TSdashboard {
-
-//   constructor(private router:Router){}
+  constructor(private router:Router){}
   
-// assign(){
-// this.router.navigate(['/appointmets']);
-// }
+assign(){
+this.router.navigate(['/appointmets']);
+}
 
-// }
+}

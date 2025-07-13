@@ -15,7 +15,6 @@ import { RouterOutlet } from '@angular/router';
 // import { Status } from './status/status';
 import { SharedLayoutModule } from "./layouts/shared-layout/shared-layout.module";
 @Component({
-  standalone: true,
   selector: 'app-root',
   template: '<router-outlet></router-outlet>',
     // imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent

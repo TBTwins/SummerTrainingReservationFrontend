@@ -3,15 +3,15 @@ import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-login',
-  imports: [],
   templateUrl: './login.html',
-  styleUrl: './login.css'
+  styleUrls: ['./login.css']
 })
+
 export class loginComponent {
 
     constructor(private router: Router){}
 
   login(){
-    this.router.navigate(['/TSdashboard']);
+    this.router.navigate(['/mastersite']);
   }
 }
