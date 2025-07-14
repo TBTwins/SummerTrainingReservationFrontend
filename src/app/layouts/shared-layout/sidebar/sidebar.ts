@@ -18,7 +18,10 @@ export class AppSidebarComponent {
     this.router.navigate(['/appointmets']);
   }
   homepage(){
-    this.router.navigate(['/TSdashboard']);
+    this.router.navigate(['/mastersite']);
+  }
+  Reserve(){
+    this.router.navigate(['/reserver']);
   }
   toggleSidebar() {
    this.sidebarOpen = !this.sidebarOpen;
