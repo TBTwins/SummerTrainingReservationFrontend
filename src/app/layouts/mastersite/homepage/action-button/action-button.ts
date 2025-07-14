@@ -1,6 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
-
+import { Router } from '@angular/router';
 @Component({
   selector: 'app-action-button',
   imports: [CommonModule],
@@ -9,5 +9,11 @@ import { Component } from '@angular/core';
 })
 export class ActionButton {
   UserRoles:string[] = ['Instructor'];
+
+  constructor(private router: Router) {}
+  
+  Reserve(){
+    this.router.navigate(['/reserver']);
+  }
 
 }

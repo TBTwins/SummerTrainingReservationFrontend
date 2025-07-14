@@ -8,7 +8,7 @@
 
 
     <div *ngIf="UserRole === 'Instructor'">
-        <button routerLink="">
+        <button (click)="Reserve()">
             <i class="fas fa-envelope"></i>
             إنشاء حجز جديد
         </button>
