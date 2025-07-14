@@ -21,23 +21,6 @@
   margin-bottom: 15px;
 }
 
-/* ===== User Info Box ===== */
-.user-box {
-  text-align: center;
-  margin-bottom: 30px;
-  background-color: #87a08f;
-  width: 210px;
-  border-radius: 8px;
-  border: 1px solid #5f5f5f;
-}
-
-.user-box .name {
-  margin-top: 10px;
-  font-weight: bold;
-  font-size: 18px;
-  margin-bottom: 5px;
-}
-
 /* ===== Navigation ===== */
 
 .nav-item {
@@ -58,20 +41,6 @@
 
 .nav-item:hover {
   background-color: rgb(163, 163, 163);
-}
-
-/* ===== Logout Button ===== */
-.logout-button {
-  background: none;
-  border: none;
-  color: #ffffff;
-  font-size: 25px;
-  margin-top: 5px;
-  cursor: pointer;
-}
-
-.logout-button:hover {
-  color: rgb(202, 37, 37);
 }
 
 /* ===== Hamburger Button ===== */

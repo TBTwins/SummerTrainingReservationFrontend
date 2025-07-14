@@ -1,18 +1,35 @@
 .dashboard {
-  display: flex;
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: 60px 1fr 50px;
   height: 100vh;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .main-content {
-  flex-grow: 1;
-  padding: 30px;
-  background-color: #ffffff;
+    display: grid;
+    grid-template-columns: auto 1fr; /* زر التنبيهات - الكروت */
+    grid-template-rows: auto 1fr; /* رأس الصفحة - المحتوى الرئيسي */
+    align-items: start;
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    align-items: start;
 }
+
 .notification-button-box {
   text-align: left;
-  margin-top: 40px;
+  /* margin-top: 40px; */
+  grid-column: 2;
+  grid-row: 1;
+  margin-right: 30px;
 }
+
+.list-box {
+  margin-top: 100px;
+  grid-column: 1;
+  grid-row: 1;
+}
+
 
 .next-appointment, .previous-appointments {
   margin-top: 20px;
@@ -21,19 +38,7 @@
   border-radius: 10px;
 }
 
-.movable-box {
-  /* position: fixed; */
-  top: 20vh;          /* 10% from top of viewport */
-  left: 30vw;          /* 5% from left of viewport */
-  width: 80vw;        /* 80% of viewport width */
-  max-width: 800px;   /* max width */
-  height: 50px;
- 
-  padding: 10px;
- 
-  box-sizing: border-box;
-  transition: width 0.3s ease;
-}
+
 .notification-box {
   display: flex;
   justify-content: flex-end;

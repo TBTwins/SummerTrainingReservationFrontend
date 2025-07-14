@@ -4,7 +4,6 @@ import { Router } from '@angular/router';
 
 @Component({
     standalone: false,  // this is now required when using NgModule
-
   selector: 'app-sidebar',
   templateUrl: './sidebar.html',
   styleUrls: ['./sidebar.css'] // <-- Changed to styleUrls (plural)
@@ -20,9 +19,6 @@ export class AppSidebarComponent {
   }
   homepage(){
     this.router.navigate(['/TSdashboard']);
-  }
-  logout(){
-    this.router.navigate(['/']);
   }
   toggleSidebar() {
    this.sidebarOpen = !this.sidebarOpen;
