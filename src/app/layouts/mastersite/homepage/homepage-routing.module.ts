@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { TSdashboard } from './TSdashboard/tsdashboard';
+import { TSdashboard } from './tsdashboard/tsdashboard';
 import { SharedLayoutComponent } from '../../shared-layout/shared-layout.component';
 import { CreateNewRole } from '../create-new-role/create-new-role';
 
