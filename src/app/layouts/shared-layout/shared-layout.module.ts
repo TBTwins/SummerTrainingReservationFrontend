@@ -17,7 +17,7 @@ import { RouterOutlet } from '@angular/router';
     CommonModule,RouterOutlet
   ],
   exports: [
-    SharedLayoutComponent
+    SharedLayoutComponent,
   ]
 })
 export class SharedLayoutModule { }
