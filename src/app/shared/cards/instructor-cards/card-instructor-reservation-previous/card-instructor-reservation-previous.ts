@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './card-instructor-reservation-previous.css'
 })
 export class CardInstructorReservationPrevious {
-
+items: any;
 }
