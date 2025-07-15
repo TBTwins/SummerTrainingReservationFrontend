@@ -13,8 +13,8 @@ export const MasterSiteRoutes: Routes = [
       },
       {
         path: 'reserver',
-        loadComponent:() =>
-          import('./ReserveMgmt/reserve.component').then(m => m.ReserveComponent)
+        loadChildren:() =>
+          import('./reserve-management/reserve-routing').then(m => m.routes)
       }
       // Add more child routes here if needed
     ]
