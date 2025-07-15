@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Reservation } from '../../../../core/models/reservation-classes';
 
 @Component({
   selector: 'app-card-instructor-reservation-upcoming',
