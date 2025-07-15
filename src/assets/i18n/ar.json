@@ -1,20 +1,19 @@
 {
     "language": "العربية ",
     "WELCOME": "مرحبًا بكم في تطبيقنا!",
+    "Header": "نظام حجز المباني",
     "GENERAL": {
       "Language": "اللغة",
-      "Logout": "تسجيل الخروج",
-      "ChangePassword": "تغيير كلمة المرور",
       "Arabic": "العربية",
       "English": "English",
-      "French": "Français",
       "create": "إضافة",
       "update": "تعديل",
       "delete": "حذف",
       "view": "اظهار",
       "exportPdf": "تصدير Pdf",
       "exportExcel": "تصدير Excel",
-      "save": "حفظ"
+      "save": "حفظ",
+      "Notification": "التنبيهات"
     },
     "CONFIRM": {
       "DELETE_MESSAGE": "هل أنت متأكد أنك تريد حذف {{entity}}؟",

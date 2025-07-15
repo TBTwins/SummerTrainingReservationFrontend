@@ -8,10 +8,10 @@ import { FormsModule } from '@angular/forms';
   selector: 'app-reserve',
   standalone: true,
   imports: [CommonModule, FormsModule],
-  templateUrl: './reserve.html',
-  styleUrl: './reserve.css'
+  templateUrl: './create-reserve.html',
+  styleUrl: './create-reserve.css'
 })
-export class Reserve {
+export class CreateReserve {
 
   showLeftSection!: boolean;
   studentCount: number = 0;

@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Reserve } from './reserve';
+import { ReservePage } from './reserve-page';
 
-describe('Reserve', () => {
-  let component: Reserve;
-  let fixture: ComponentFixture<Reserve>;
+describe('ReservePage', () => {
+  let component: ReservePage;
+  let fixture: ComponentFixture<ReservePage>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Reserve]
+      imports: [ReservePage]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Reserve);
+    fixture = TestBed.createComponent(ReservePage);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
