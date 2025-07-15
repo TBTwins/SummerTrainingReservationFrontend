@@ -2,8 +2,7 @@ import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 
 
-@Component({
-    standalone: false,  // this is now required when using NgModule
+@Component({ // this is now required when using NgModule
   selector: 'app-sidebar',
   templateUrl: './sidebar.html',
   styleUrls: ['./sidebar.css'] // <-- Changed to styleUrls (plural)

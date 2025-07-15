@@ -13,14 +13,15 @@ import { RouterOutlet } from '@angular/router';
 // import { FormsModule } from '@angular/forms';
 
 // import { Status } from './status/status';
-import { SharedLayoutModule } from "./layouts/shared-layout/shared-layout.module";
+// import { SharedLayoutModule } from "./layouts/shared-layout/shared-layout.module";
+import { SharedLayoutComponent } from './layouts/shared-layout/shared-layout.component';
 @Component({
   selector: 'app-root',
   template: '<router-outlet></router-outlet>',
     // imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
   templateUrl: './app.html',
   styleUrl: './app.css',
-  imports: [SharedLayoutModule, RouterOutlet]
+  imports: [RouterOutlet]
 })
 export class AppComponent {
   protected title = 'KAU-product';

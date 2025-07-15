@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 
-@Component({
-    standalone: false,  // this is now required when using NgModule
+@Component({  // this is now required when using NgModule
   selector: 'app-footer',
   templateUrl: './footer.html',
   styleUrls: ['./footer.css']

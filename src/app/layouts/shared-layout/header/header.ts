@@ -2,7 +2,6 @@ import { Component } from '@angular/core';
 
 import { Router } from '@angular/router';
 @Component({
-    standalone: false,  // this is now required when using NgModule
   selector: 'app-header',
   templateUrl: './header.html',
   styleUrls: ['./header.css']

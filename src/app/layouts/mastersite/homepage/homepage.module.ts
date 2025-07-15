@@ -2,7 +2,7 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { HomePageRoutingModule } from './homepage-routing.module';
 import { TSdashboard } from './tsdashboard/tsdashboard';
-import { SharedLayoutModule } from '../../shared-layout/shared-layout.module';
+import { SharedLayoutComponent } from '../../shared-layout/shared-layout.component';
 
 
 @NgModule({
@@ -10,7 +10,7 @@ import { SharedLayoutModule } from '../../shared-layout/shared-layout.module';
     CommonModule,
     HomePageRoutingModule,
     TSdashboard,
-    SharedLayoutModule
+    SharedLayoutComponent
   ]
 
 })

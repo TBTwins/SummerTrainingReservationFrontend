@@ -5,7 +5,6 @@ import { CommonModule } from '@angular/common';
 import { Notification } from '../notification/notification';
 import { ActionButton } from '../action-button/action-button';
 import { CardList } from '../../../../shared/card-list/card-list';
-import { SharedLayoutModule } from '../../../shared-layout/shared-layout.module';
 
 export type rreservationes = {
   id: number;
@@ -16,7 +15,7 @@ export type rreservationes = {
 
 @Component({
   selector: 'app-tsdashboard',
-  imports: [CommonModule, Notification, ActionButton,CardList,SharedLayoutModule],
+  imports: [CommonModule, Notification, ActionButton,CardList],
   templateUrl: './tsdashboard.html',
   styleUrls: ['./tsdashboard.css']
 })
