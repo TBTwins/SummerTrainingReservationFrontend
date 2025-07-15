@@ -14,12 +14,11 @@ import { RouterOutlet } from '@angular/router';
 
 // import { Status } from './status/status';
 // import { SharedLayoutModule } from "./layouts/shared-layout/shared-layout.module";
-import { SharedLayoutComponent } from './layouts/shared-layout/shared-layout.component';
 @Component({
   selector: 'app-root',    // imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
   templateUrl: './app.html',
   styleUrl: './app.css',
-  imports: [RouterOutlet,SharedLayoutComponent]
+  imports: [RouterOutlet]
 })
 export class AppComponent {
   protected title = 'Building-Reserve-Management';
