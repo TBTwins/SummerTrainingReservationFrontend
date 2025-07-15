@@ -1,0 +1,29 @@
+.card-container {
+    width: 100%;
+    max-width: 800px;
+    height: 250px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap; /* ❌ disable wrapping */
+    gap: 16px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    overflow-x: auto;
+     /* ✅ scroll horizontally */
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    scroll-behavior: smooth;
+    
+  }  
+
+
+.no-data-text {
+  margin: auto;
+  font-size: 1.5rem;
+  color: #999;
+  text-align: center;
+  width: 100%;
+}
