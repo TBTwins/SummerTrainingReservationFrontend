@@ -15,7 +15,8 @@
         الصفحة الرئيسية
       </button>
       @if (UserRoles.includes('SystemManager')) {
-        <button routerLink="mastersite/dashboard" class="nav-item">
+        <button (click)="UserMgmt()" class="nav-item">
+          <span class="material-symbols-outlined">manage_accounts</span>
           إدارة المستخدمين
         </button>
         <button (click)="Reserve()" class="nav-item">

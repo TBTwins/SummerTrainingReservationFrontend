@@ -1,3 +1,15 @@
-<app-tsdashboard></app-tsdashboard>
-<app-notification></app-notification>
-<app-action-button></app-action-button>
+
+<div class="dashboard" dir="rtl">
+  
+    <div class="main-content">
+      <div class="notification-button-box">
+        <app-action-button></app-action-button>
+        <div class="notification-box">
+          <app-notification></app-notification>
+        </div>
+      </div>
+      <app-card-list class="list-box" [items]="reservation()" typeFlag="support-reservation-upcoming"></app-card-list>
+       
+    </div>
+     
+  </div>
