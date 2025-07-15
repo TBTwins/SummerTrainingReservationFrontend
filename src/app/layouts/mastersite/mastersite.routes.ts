@@ -15,6 +15,11 @@ export const MasterSiteRoutes: Routes = [
         path: 'create-reservation',
         loadChildren:() =>
           import('./reserve-management/reserve-routing').then(m => m.routes)
+      },
+      {
+        path: 'request-management',
+        loadComponent:() =>
+          import('./request-management/request-management').then(m => m.RequestManagement)
       }
       // Add more child routes here if needed
     ]

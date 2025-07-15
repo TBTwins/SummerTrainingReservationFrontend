@@ -22,6 +22,9 @@ export class AppSidebarComponent {
   Reserve(){
     this.router.navigate(['mastersite/create-reservation']);
   }
+  Requests(){
+    this.router.navigate(['mastersite/request-management']);
+  }
   toggleSidebar() {
    this.sidebarOpen = !this.sidebarOpen;
   if (this.sidebarOpen) {
