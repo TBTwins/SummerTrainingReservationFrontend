@@ -13,7 +13,7 @@ export class ActionButton {
   constructor(private router: Router) {}
   
   Reserve(){
-    this.router.navigate(['/reserver']);
+    this.router.navigate(['/reservation-managmenet']);
   }
 
 }
