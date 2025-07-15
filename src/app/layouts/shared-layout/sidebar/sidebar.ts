@@ -14,13 +14,13 @@ export class AppSidebarComponent {
   constructor(private router:Router){}
   
   assign(){
-    this.router.navigate(['/appointmets']);
+    this.router.navigate(['mastersite/appointmets']);
   }
   homepage(){
     this.router.navigate(['/mastersite']);
   }
   Reserve(){
-    this.router.navigate(['/reserver']);
+    this.router.navigate(['mastersite/reserver']);
   }
   toggleSidebar() {
    this.sidebarOpen = !this.sidebarOpen;

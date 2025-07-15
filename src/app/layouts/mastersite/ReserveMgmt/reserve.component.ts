@@ -9,7 +9,7 @@ import { FormsModule } from '@angular/forms';
   standalone: true,
   imports: [CommonModule, FormsModule],
   templateUrl: './reserve.html',
-  styleUrl: './reserve.css'
+  styleUrls: ['./reserve.css']
 })
 export class ReserveComponent {
 
