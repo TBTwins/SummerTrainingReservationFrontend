@@ -11,7 +11,7 @@ import { FormsModule } from '@angular/forms';
   templateUrl: './reserve.html',
   styleUrl: './reserve.css'
 })
-export class Reserve {
+export class ReserveComponent {
 
   showLeftSection!: boolean;
   studentCount: number = 0;

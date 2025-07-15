@@ -32,7 +32,7 @@ export const routes: Routes = [
   },
   {
     path:'reserver',
-    loadChildren: () => import('./layouts/mastersite/ReserveMgmt/reserve.module').then(m => m.ReserveModule),
+    loadComponent: () => import('./layouts/mastersite/ReserveMgmt/reserve.componet').then(m => m.ReserveComponent),
   }
   
     // {path:'login', component: loginComponent},
