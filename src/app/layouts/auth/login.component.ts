@@ -7,7 +7,7 @@ import { Router } from '@angular/router';
   styleUrls: ['./login.css']
 })
 
-export class loginComponent {
+export class LoginComponent {
 
     constructor(private router: Router){}
 

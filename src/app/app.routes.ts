@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
 import { SharedLayoutComponent } from './layouts/shared-layout/shared-layout.component';
-import { loginComponent } from './layouts/auth/login/loginComponent';
+// import { loginComponent } from './layouts/auth/login.component';
 // import { TSdashboard } from './tsdashboard/tsdashboard';
 // import { SearchBar } from './search-bar/search-bar';
 // import { Splash } from './splash/splash';
@@ -24,15 +24,15 @@ export const routes: Routes = [
   // },
   {
     path:'',
-    loadChildren: () => import('./layouts/auth/login.module').then(m => m.LoginModule),
+    loadComponent: () => import('./layouts/auth/login.component').then(m => m.LoginComponent),
   },  
   {
     path:'mastersite',
-    loadChildren: () => import('./layouts/mastersite/HomePage/homepage.module').then(m => m.HomePageModule),
+    loadChildren: () => import('./layouts/mastersite/homepage/homepage.module').then(m => m.HomePageModule),
   },
   {
     path:'reserver',
-    loadChildren: () => import('./layouts/mastersite/ReserveMgmt/reserve.module').then(m => m.ReserveModule),
+    loadComponent: () => import('./layouts/mastersite/ReserveMgmt/reserve.componet').then(m => m.ReserveComponent),
   }
   
     // {path:'login', component: loginComponent},

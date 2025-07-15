@@ -16,13 +16,11 @@ import { RouterOutlet } from '@angular/router';
 // import { SharedLayoutModule } from "./layouts/shared-layout/shared-layout.module";
 import { SharedLayoutComponent } from './layouts/shared-layout/shared-layout.component';
 @Component({
-  selector: 'app-root',
-  template: '<router-outlet></router-outlet>',
-    // imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
+  selector: 'app-root',    // imports: [RouterOutlet,Header,Footer,loginComponent,Table, Splash,ActionButton, Report,SearchBar,CreateUserComponent
   templateUrl: './app.html',
   styleUrl: './app.css',
-  imports: [RouterOutlet]
+  imports: [RouterOutlet,SharedLayoutComponent]
 })
 export class AppComponent {
-  protected title = 'KAU-product';
+  protected title = 'Building-Reserve-Management';
 }
