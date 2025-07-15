@@ -1,0 +1,78 @@
+{
+    "language": "En",
+    "WELCOME": "Welcome to our application!",
+    "GENERAL":{
+      "Language":"Language",
+      "Logout":"Logout",
+      "ChangePassword":"Change Password",
+      "Arabic":"العربية",
+      "English":"English",
+      "French":"Français",
+      "create":"Create",
+      "update":"Update",
+      "delete":"Delete",
+      "save":"Save",
+      "view":"View",
+      "exportPdf":"Export PDF",
+      "exportExcel":"Export Excel"
+    },
+    "CONFIRM": {
+      "DELETE_MESSAGE": "Are you sure you want to delete {{entity}}?",
+      "DELETE_HEADER": "Confirm Deletion",
+      "CREATE_MESSAGE": "Are you sure you want to create {{entity}}?",
+      "CREATE_HEADER": "Confirm Creation",
+      "UPDATE_MESSAGE": "Are you sure you want to update {{entity}}?",
+      "UPDATE_HEADER": "Confirm Update",
+      "CANCEL_MESSAGE": "Operation cancelled",
+      "ACCEPT": "Yes",
+      "REJECT": "No"
+    },
+    "LOGIN":{
+      "RegisterdUser":"Registered user",
+      "Employee":"Employee",
+      "OrganizationCode":"Organization Code",
+      "EnterOrganizationCode":"Enter Organization Code",
+      "UserName":"User Name",
+      "EnterUserName":"Enter User Name",
+      "Password":"Password",
+      "EnterPassword":"Enter Password",
+      "BUcode":"BU code",
+      "EnterBUcode":"Enter BU code",
+      "Employeecode":"Employee code",
+      "EnterEmployeecode":"Enter Employee code",
+      "Login":"Login",
+      "Welcome":"Welcome !",
+      "brief":"Take charge of your business like never before – log in now and experience the difference!",
+      "validity":"Field is required"
+  
+    },
+    "TABLE":{
+      "FilterBy":"Filter By",
+      "SortBy":"Sort By",
+       "PermissionType":"Permission Type / Request Date",
+      "From":"From",
+      "To":"To",
+      "DurationMinutes":"Duration Minutes",
+      "Reviewer":"Reviewer",
+      "Notes":"Notes",
+      "Decision":"Decision"
+    },
+    "COLOR":{
+      "list":{
+        "code":"Code",
+        "name":"Name",
+        "color":"Color",
+        "actions":"Actions",
+        "shortName":"Short Name"
+      },
+      "create":{
+        "code":"Code",
+        "name":"Name",
+        "shortName":"Short Name",
+        "color":"Color"
+      }
+    }
+  
+  
+  }
+  
