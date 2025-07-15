@@ -26,13 +26,10 @@ export const routes: Routes = [
     path:'',
     loadComponent: () => import('./layouts/auth/login.component').then(m => m.LoginComponent),
   },  
-  {
-    path:'mastersite',
-    loadChildren: () => import('./layouts/mastersite/HomePage/homepage.module').then(m => m.HomePageModule),
-  },
-  {
-    path:'reserver',
-    loadChildren: () => import('./layouts/mastersite/ReserveMgmt/reserve.module').then(m => m.ReserveModule),
+  
+   {
+    path: 'mastersite',
+    loadChildren: () => import('./layouts/mastersite/mastersite.routes').then(m => m.MasterSiteRoutes),
   }
   
     // {path:'login', component: loginComponent},
