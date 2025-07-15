@@ -12,7 +12,7 @@ export const MasterSiteRoutes: Routes = [
           import('./homepage/homepage.component').then(m => m.HomePageComponent)
       },
       {
-        path: 'reservation-managmenet',
+        path: 'create-reservation',
         loadChildren:() =>
           import('./reserve-management/reserve-routing').then(m => m.routes)
       }
