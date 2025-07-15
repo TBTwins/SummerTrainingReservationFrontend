@@ -10,46 +10,40 @@
     
     <nav class="nav-menu">
       <button (click)="homepage()" class="nav-item">
-        <span class="material-symbols-outlined">home</span>
+                  <img src="./images/home_.png" style="height: 24px; width: 24px; vertical-align: middle;">
+
         الصفحة الرئيسية
       </button>
       @if (UserRoles.includes('SystemManager')) {
-        <button routerLink="mastersite/dashboard" class="nav-item">
+        <button (click)="UserMgmt()" class="nav-item">
           <span class="material-symbols-outlined">manage_accounts</span>
           إدارة المستخدمين
         </button>
         <button (click)="Reserve()" class="nav-item">
-          <span class="material-symbols-outlined">calendar_today</span>
           إدارة الحجوزات
         </button>
         <button routerLink="/dashboard" class="nav-item">
-          <span class="material-symbols-outlined">location_city</span>
           إدارة المرافق
         </button>
-        <button routerLink="/dashboard" class="nav-item">
-          <span class="material-symbols-outlined">assignment</span>
+        <button (click)="Requests()" class="nav-item">
           إدارة الطلبات
         </button>
       }
       @if (UserRoles.includes('TechnicalManager')) {
         <button routerLink="/dashboard" class="nav-item">
-          <span class="material-symbols-outlined">work_outline</span>
           إدارة التعيينات
         </button>
         <button routerLink="/dashboard" class="nav-item">
-          <span class="material-symbols-outlined">bar_chart</span>
           إدارة التقارير
         </button>
       }
       @if (UserRoles.includes('Instructor')) {
         <button routerLink="/dashboard" class="nav-item">
-          <span class="material-symbols-outlined">event</span>
           الحجوزات
         </button>
       }
       @if (UserRoles.includes('Technical')) {
         <button routerLink="/dashboard" class="nav-item">
-          <span class="material-symbols-outlined">assignment_ind</span>
           التعيينات
         </button>
       }

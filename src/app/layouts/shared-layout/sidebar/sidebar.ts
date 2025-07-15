@@ -20,7 +20,13 @@ export class AppSidebarComponent {
     this.router.navigate(['/mastersite']);
   }
   Reserve(){
-    this.router.navigate(['mastersite/reserver']);
+    this.router.navigate(['mastersite/reservation-management']);
+  }
+  UserMgmt(){
+    this.router.navigate(['mastersite/user-management']);
+  }
+  Requests(){
+    this.router.navigate(['mastersite/request-management']);
   }
   toggleSidebar() {
    this.sidebarOpen = !this.sidebarOpen;

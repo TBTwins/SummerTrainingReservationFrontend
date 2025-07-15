@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { TSdashboard } from './tsdashboard';
+import { RequestManagement } from './request-management';
 
-describe('TSdashboard', () => {
-  let component: TSdashboard;
-  let fixture: ComponentFixture<TSdashboard>;
+describe('RequestManagement', () => {
+  let component: RequestManagement;
+  let fixture: ComponentFixture<RequestManagement>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TSdashboard]
+      imports: [RequestManagement]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(TSdashboard);
+    fixture = TestBed.createComponent(RequestManagement);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

@@ -1,20 +1,21 @@
 {
     "language": "En",
     "WELCOME": "Welcome to our application!",
+    "Header": "Building Reservation System",
     "GENERAL":{
       "Language":"Language",
       "Logout":"Logout",
       "ChangePassword":"Change Password",
       "Arabic":"العربية",
       "English":"English",
-      "French":"Français",
       "create":"Create",
       "update":"Update",
       "delete":"Delete",
       "save":"Save",
       "view":"View",
       "exportPdf":"Export PDF",
-      "exportExcel":"Export Excel"
+      "exportExcel":"Export Excel",
+      "Notification": "Notifications"
     },
     "CONFIRM": {
       "DELETE_MESSAGE": "Are you sure you want to delete {{entity}}?",
