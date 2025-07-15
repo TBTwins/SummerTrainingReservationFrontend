@@ -2,9 +2,9 @@ import { Routes } from '@angular/router';
 
 export const MasterSiteRoutes: Routes = [
   {
-    path: '',
+   path: '',
     loadComponent: () =>
-      import('../shared-layout/shared-layout.component').then(m => m.SharedLayoutComponent),
+      import('./mastersite.component').then(m => m.MastersiteComponent),
     children: [
       {
         path: '',
@@ -12,7 +12,7 @@ export const MasterSiteRoutes: Routes = [
           import('./homepage/homepage.component').then(m => m.HomePageComponent)
       },
       {
-        path: 'reserver',
+        path: 'reservation-managmenet',
         loadComponent:() =>
           import('./ReserveMgmt/reserve.component').then(m => m.ReserveComponent)
       }
