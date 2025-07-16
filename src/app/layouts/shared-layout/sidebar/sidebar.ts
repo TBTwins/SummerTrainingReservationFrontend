@@ -20,7 +20,7 @@ export class AppSidebarComponent {
     this.router.navigate(['/mastersite']);
   }
   Reserve(){
-    this.router.navigate(['mastersite/reservation-management']);
+    this.router.navigate(['mastersite/reservation-management/book']);
   }
   UserMgmt(){
     this.router.navigate(['mastersite/user-management']);
