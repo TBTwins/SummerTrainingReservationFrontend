@@ -1,65 +1,65 @@
-<button 
-  class="hamburger-btn" 
-  (click)="toggleSidebar()" 
+<button
+  class="hamburger-btn"
+  (click)="toggleSidebar()"
   aria-label="Open sidebar"
 >
   &#9776;
 </button>
 <aside class="sidebar" [class.show]="sidebarOpen">
-    <img src="assets/icons/kau-logo.png" alt="شعار الجامعة" class="logo">
-    
+    <img Src="assets/icons/kau-logo.png" alt="شعار الجامعة" class="logo">
+
     <nav class="nav-menu">
-      <button (click)="homepage()" class="nav-item">
+      <button routerLink="/mastersite" class="nav-item">
                   <img src="assets/icons/home-icon.png" class="icon">
 
         الصفحة الرئيسية
       </button>
       @if (UserRoles.includes('SystemManager')) {
-        <button (click)="UserMgmt()" class="nav-item">
+        <button routerLink="user-management" class="nav-item">
                             <img src="assets/icons/user-icon.png" class="icon">
 
           إدارة المستخدمين
         </button>
-        <button (click)="Reserve()" class="nav-item">
+        <button routerLink="reservation-management" class="nav-item">
                                       <img src="assets/icons/reservation-icon.png" class="icon">
 
           إدارة الحجوزات
         </button>
-        <button routerLink="/dashboard" class="nav-item">
+        <button routerLink="building-management" class="nav-item">
                                       <img src="assets/icons/building-icon.png" class="icon">
 
           إدارة المرافق
         </button>
-        <button (click)="Requests()" class="nav-item">
+        <button routerLink="request-management" class="nav-item">
                                       <img src="assets/icons/request-icon.png" class="icon">
 
           إدارة الطلبات
         </button>
       }
       @if (UserRoles.includes('TechnicalManager')) {
-        <button routerLink="/dashboard" class="nav-item">
+        <button routerLink="assignments-management" class="nav-item">
                                       <img src="assets/icons/assign-icon.png" class="icon">
 
           إدارة التعيينات
         </button>
-        <button routerLink="/dashboard" class="nav-item">
+        <button routerLink="report-management" class="nav-item">
                                       <img src="assets/icons/report-icon.png" class="icon">
 
           إدارة التقارير
         </button>
       }
       @if (UserRoles.includes('Instructor')) {
-        <button routerLink="/dashboard" class="nav-item">
-                                      <img src="assets/icons/reservaion-icon.png" class="icon">
+        <button routerLink="reservation-management" class="nav-item">
+                                      <img src="assets/icons/reservation-icon.png" class="icon">
 
           الحجوزات
         </button>
       }
       @if (UserRoles.includes('Technical')) {
-        <button routerLink="/dashboard" class="nav-item">
+        <button routerLink="reservation-assignments" class="nav-item">
                                       <img src="assets/icons/assign-icon.png" class="icon">
 
-          التعيينات
+          تعيينات الحجوزات
         </button>
       }
     </nav>

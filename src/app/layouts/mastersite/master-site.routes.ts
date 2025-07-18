@@ -4,12 +4,12 @@ export const MasterSiteRoutes: Routes = [
   {
    path: '',
     loadComponent: () =>
-      import('./mastersite.component').then(m => m.MastersiteComponent),
+      import('./master-site.component').then(m => m.MasterSiteComponent),
     children: [
       {
         path: '',
         loadComponent: () =>
-          import('./homepage/homepage.component').then(m => m.HomePageComponent)
+          import('./home-page/home-page').then(m => m.HomePage)
       },
       {
         path: 'reservation-management',
@@ -25,7 +25,27 @@ export const MasterSiteRoutes: Routes = [
         path: 'request-management',
         loadComponent:() =>
           import('./request-management/request-management').then(m => m.RequestManagement)
-      }
+      },
+      {
+        path:'building-management',
+        loadComponent: () =>
+          import('./building-management/building-management').then(m => m.BuildingManagementComponent)
+      },
+      {
+        path:'report-management',
+        loadComponent: () =>
+          import('./report-management/report-management').then(m => m.ReportManagement)
+      },
+      {
+        path:'assignments-management',
+        loadComponent: () =>
+          import('./assignments-management/assignments-management').then(m => m.AssignmentsManagement)
+      },
+      {
+        path:'reservation-assignments',
+        loadComponent: () =>
+          import('./reservation-assignments/reservation-assignments').then(m => m.ReservationAssignments)
+      },
       // Add more child routes here if needed
     ]
   }

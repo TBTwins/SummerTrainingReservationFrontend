@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { SharedLayoutComponent } from './layouts/shared-layout/shared-layout.component';
+import { UiCommon } from './layouts/ui-common/ui-common';
 // import { loginComponent } from './layouts/auth/login.component';
 // import { TSdashboard } from './tsdashboard/tsdashboard';
 // import { SearchBar } from './search-bar/search-bar';
@@ -16,7 +16,7 @@ import { SharedLayoutComponent } from './layouts/shared-layout/shared-layout.com
 export const routes: Routes = [
   //   {
   //   path: '',
-  //   component: SharedLayoutComponent,
+  //   component: UiCommon,
   //   children: [
   //     { path: '', component: Nawaftest }
   //     // other child routes here
@@ -25,13 +25,13 @@ export const routes: Routes = [
   {
     path:'',
     loadComponent: () => import('./layouts/auth/login.component').then(m => m.LoginComponent),
-  },  
-  
+  },
+
    {
     path: 'mastersite',
-    loadChildren: () => import('./layouts/mastersite/mastersite.routes').then(m => m.MasterSiteRoutes),
+    loadChildren: () => import('./layouts/mastersite/master-site.routes').then(m => m.MasterSiteRoutes),
   }
-  
+
     // {path:'login', component: loginComponent},
     // {path: 'splash', component:Splash},
     // {path: 'TSdashboard', component:TSdashboard},

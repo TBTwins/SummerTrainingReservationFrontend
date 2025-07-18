@@ -12,6 +12,6 @@ import { RouterOutlet } from '@angular/router';
     AppFooterComponent,
     AppSidebarComponent,RouterOutlet]})
 
-export class UiCommonComponent {
+export class UiCommon {
   // Component logic here
 }

@@ -13,18 +13,18 @@ export type rreservationes = {
   stock?: number;
 };
 @Component({
-  selector: 'app-homepage',
+  selector: 'app-home-page',
   standalone: true,
   imports: [ActionButton,Notification,CardList],
-  templateUrl: './homepage.html',
-  styleUrls: ['./homepage.css']
+  templateUrl: './home-page.html',
+  styleUrls: ['./home-page.css']
 })
-export class HomePageComponent {
+export class HomePage {
 
   constructor(private router:Router){}
-  
+
 assign(){
-this.router.navigate(['/appointmets']);
+this.router.navigate(['/appointments']);
 }
 
 reservation = signal<rreservationes[]>([

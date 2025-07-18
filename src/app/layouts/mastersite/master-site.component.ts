@@ -1,13 +1,13 @@
 import { Component } from '@angular/core';
-import { SharedLayoutComponent } from "../ui-common/shared-layout.component";
+import { UiCommon } from "../ui-common/ui-common";
 import { RouterOutlet } from '@angular/router';
 
 @Component({
-  selector: 'app-mastersite',
-  imports: [SharedLayoutComponent,RouterOutlet],
-  templateUrl: './mastersite.html',
-  styleUrl: './mastersite.css'
+  selector: 'app-master-site',
+  imports: [UiCommon,RouterOutlet],
+  templateUrl: './master-site.html',
+  styleUrl: './master-site.css'
 })
-export class MastersiteComponent {
+export class MasterSiteComponent {
 
 }

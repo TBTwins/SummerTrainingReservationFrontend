@@ -1,5 +1,5 @@
 import { Component, input } from '@angular/core';
-import { rreservationes } from '../../../layouts/shared-layout/test-view-saeed/test-view-saeed';
+import { rreservationes } from '../../../layouts/ui-common/test-view-saeed/test-view-saeed';
 
 @Component({
   selector: 'app-support-reservation-card-list',

@@ -9,5 +9,7 @@ import { Table } from '../../../../shared/table/table';
 })
 export class UserMgmtPage {
   
-
+create_user(){
+  
+}
 }

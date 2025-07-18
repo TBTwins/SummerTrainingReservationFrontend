@@ -1,5 +1,5 @@
 
-import { GroupedHalls,Hall } from '../models/reservation-classes';
+import { GroupedHalls,Hall } from './reservation-classes';
 
 export function groupHallsByBuilding(hallsList: Hall[]): GroupedHalls[] {
   const map = new Map<string, GroupedHalls>();

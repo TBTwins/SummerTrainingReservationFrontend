@@ -92,7 +92,7 @@ export class TestViewSaeed {
 
 
 
-  
+
    mohammad  = signal<rreservationes[]>([
      {
       id: 14,
@@ -130,8 +130,8 @@ export class TestViewSaeed {
       date: new Date('2025-07-01'),
       stock: 10,
     },
-    
-    
+
+
     {
       id: 16,
       title: 'علم البيانات مع R',
@@ -145,7 +145,7 @@ export class TestViewSaeed {
       date: new Date('2025-08-11'),
       stock: 9,
     },
-    
+
   ]);
 
 
@@ -154,5 +154,5 @@ export class TestViewSaeed {
 
 
 
-  
+
 }

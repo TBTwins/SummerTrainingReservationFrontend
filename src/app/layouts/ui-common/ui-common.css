@@ -4,6 +4,6 @@
 main {
   flex: 1;
   padding: 16px;
-  height: 100vw - 250;
-  width: 100vw -250;
+  height: calc(100vw - 250);
+  width: calc(100vw - 250);
 }

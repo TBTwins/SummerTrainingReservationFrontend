@@ -6,11 +6,11 @@ import { Table } from '../../../shared/table/table'; // Adjust this path if need
   selector: 'app-room-mgmt',
   standalone: true,
   imports: [FormsModule, Table],
-  templateUrl: './build.html',
-  styleUrls: ['./build.css']
+  templateUrl: './building-management.html',
+  styleUrls: ['./building-management.css']
 })
 
-export class RoomMgmtComponent {
+export class BuildingManagementComponent {
   selectedBuilding = '';
   buildings = ['المبنى رقم 471', 'المبنى رقم 535', 'المبنى رقم 818'];
 

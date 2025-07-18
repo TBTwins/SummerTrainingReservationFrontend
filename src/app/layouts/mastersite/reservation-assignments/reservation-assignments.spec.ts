@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Nawaftest } from './nawaftest';
+import { ReservationAssignments } from './reservation-assignments';
 
-describe('Nawaftest', () => {
-  let component: Nawaftest;
-  let fixture: ComponentFixture<Nawaftest>;
+describe('ReservationAssignments', () => {
+  let component: ReservationAssignments;
+  let fixture: ComponentFixture<ReservationAssignments>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Nawaftest]
+      imports: [ReservationAssignments]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Nawaftest);
+    fixture = TestBed.createComponent(ReservationAssignments);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
