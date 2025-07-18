@@ -3,10 +3,13 @@
 .main-content {
   flex-grow: 1;
   padding: 30px;
+  padding-top: 30px;
   background-color: #ffffff;
   grid-column: 2/2;
   grid-row: 2/2;
 }
+
+/* ========== FORM + ELEMENTS ========== */
 
 .next-appointment,
 .previous-appointments {
@@ -19,8 +22,7 @@
 .form-container {
   display: flex;
   justify-content: space-between;
-  margin-top: 40px;
-  padding-bottom: 160px;
+  padding-bottom: 10px;
 }
 
 .form-left {
@@ -66,6 +68,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
+  margin-top: 10px;
 }
 
 .room {
@@ -83,46 +86,45 @@
   border: 1px solid #ccc;
   background: #f9f9f9;
   border-radius: 10px;
+  font-size: 18px;
+}
+
+.form-right input[type="text"],
+.form-right input[type="date"],
+.form-right input[type="time"],
+.form-right input[type="number"],
+.form-right select {
+  padding: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
 }
 
 .form-right input[type="text"] {
   width: 40%;
   max-width: 350px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right input[type="date"] {
   width: 40%;
   max-width: 350px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right input[type="time"] {
   width: 25%;
   max-width: 200px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right input[type="number"] {
   width: 30%;
   max-width: 200px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .form-right select {
   width: 35%;
   max-width: 300px;
-  padding: 8px;
-  font-size: 14px;
-  box-sizing: border-box;
 }
 
 .radio-group {
@@ -131,10 +133,18 @@
   margin-bottom: 10px;
 }
 
+.radio-group label {
+  margin-left: 15px;
+}
+
 .time-range {
   display: flex;
   align-items: center;
   gap: 5px;
+}
+
+.time-range input {
+  margin: 0 5px;
 }
 
 .required-asterisk {
@@ -142,31 +152,21 @@
   margin-right: 3px;
 }
 
-.time-range input {
-  margin: 0 5px;
-}
-
-.radio-group label {
-  margin-left: 15px;
-}
-
-
-/* Validation states */
+/* ❗ Validation feedback */
 input.ng-invalid.ng-touched,
 select.ng-invalid.ng-touched {
   border: 1px solid red;
   background-color: #ffe6e6;
 }
 
-/* ✅ Prevent layout shifting when error appears */
 .error-message {
   color: red;
   font-size: 13px;
   margin-top: 5px;
-  min-height: 16px; /* Reserve space */
+  min-height: 16px;
 }
 
-
+/* Group styling */
 .form-group {
   margin-bottom: 20px;
   display: flex;
@@ -186,14 +186,7 @@ select.ng-invalid.ng-touched {
   border: 1px solid #ccc;
 }
 
-.error-message {
-  color: red;
-  font-size: 13px;
-  min-height: 18px; /* reserve space */
-  margin-top: 4px;
-}
-
-
+/* Room selector toggle */
 .building-header {
   background-color: #3f5946;
   color: white;
@@ -209,13 +202,6 @@ select.ng-invalid.ng-touched {
 
 .building-header:hover {
   background-color: #65846e;
-}
-
-.room-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-  margin-top: 10px;
 }
 
 .arrow {
