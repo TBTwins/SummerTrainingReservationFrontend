@@ -1,12 +1,12 @@
-import { RenderMode, ServerRoute } from '@angular/ssr';
-import { CardList } from './card-list/card-list';
+// import { RenderMode, ServerRoute } from '@angular/ssr';
+// import { CardList } from './card-list/card-list';
 
 
-export const serverRoutes: ServerRoute[] = [
+// export const serverRoutes: ServerRoute[] = [
   
-  {
-    path: '**',
-    renderMode: RenderMode.Prerender
-  },
+//   {
+//     path: '**',
+//     renderMode: RenderMode.Prerender
+//   },
   
-];
+// ];

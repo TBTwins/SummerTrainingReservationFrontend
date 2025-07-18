@@ -1,0 +1,20 @@
+<div class="dashboard">
+<h2> إدارة المباني</h2>
+<div class="room-mgmt-container">
+  <div class="building-selector">
+    <label for="building">معرف المبنى <span class="required">*</span></label>
+    <select id="building" [(ngModel)]="selectedBuilding">
+      <option value="" disabled selected>الرجاء اختيار المبنى من القائمة</option>
+      <option *ngFor="let building of buildings" [value]="building">{{ building }}</option>
+    </select>
+  </div>
+
+  <button class="add-btn" (click)="addRoom()">
+    <i class="fa fa-plus-square"></i> إضافة قاعات
+  </button>
+
+  <!-- ✅ Your existing internal table -->
+  <app-table></app-table>
+</div>
+
+</div>

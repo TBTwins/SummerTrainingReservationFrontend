@@ -1,0 +1,74 @@
+{
+    "language": "العربية ",
+    "WELCOME": "مرحبًا بكم في تطبيقنا!",
+    "Header": "نظام حجز المباني",
+    "GENERAL": {
+      "Language": "اللغة",
+      "Arabic": "العربية",
+      "English": "English",
+      "create": "إضافة",
+      "update": "تعديل",
+      "delete": "حذف",
+      "view": "اظهار",
+      "exportPdf": "تصدير Pdf",
+      "exportExcel": "تصدير Excel",
+      "save": "حفظ",
+      "Notification": "التنبيهات"
+    },
+    "CONFIRM": {
+      "DELETE_MESSAGE": "هل أنت متأكد أنك تريد حذف {{entity}}؟",
+      "DELETE_HEADER": "تأكيد الحذف",
+      "CREATE_MESSAGE": "هل أنت متأكد أنك تريد إنشاء {{entity}}؟",
+      "CREATE_HEADER": "تأكيد الإنشاء",
+      "UPDATE_MESSAGE": "هل أنت متأكد أنك تريد تحديث {{entity}}؟",
+      "UPDATE_HEADER": "تأكيد التحديث",
+      "CANCEL_MESSAGE": "تم إلغاء العملية",
+       "ACCEPT": "نعم",
+      "REJECT": "لا"
+    },
+    "LOGIN": {
+      "RegisterdUser": "مستخدم مسجل",
+      "Employee": "موظف",
+      "OrganizationCode": "كود المؤسسة",
+      "EnterOrganizationCode": "أدخل كود المؤسسة",
+      "UserName": "اسم المستخدم",
+      "EnterUserName": "أدخل اسم المستخدم",
+      "Password": "كلمة المرور",
+      "EnterPassword": "أدخل كلمة المرور",
+      "BUcode": "رمز وحدة النشاط",
+      "EnterBUcode": "ادخل رمز وحدة النشاط",
+      "Employeecode": "كود الموظف",
+      "EnterEmployeecode": "ادخل كود الموظف",
+      "Login": "تسجيل الدخول",
+      "Welcome": "مرحباً !",
+      "brief": "قم بإدارة أعمالك بشكل أفضل من أي وقت مضى - قم بتسجيل الدخول الآن وجرب الفرق!",
+      "validity": "الحقل مطلوب"
+    },
+    "TABLE": {
+      "FilterBy": "تصفية حسب",
+      "SortBy": "فرز حسب",
+      "PermissionType": "نوع الإذن/تاريخ الطلب",
+      "From": "من",
+      "To": "الي",
+      "DurationMinutes": "المدة بالدقائق",
+      "Reviewer": "المراجع",
+      "Notes": "ملحوظات",
+      "Decision": "قرار"
+    },
+    "COLOR": {
+      "list": {
+        "code": "كود",
+        "name": "اسم",
+        "color": "اللون",
+        "actions": "الاجراءات",
+        "shortName": "اسم قصير"
+      },
+      "create": {
+        "code": "كود",
+        "name": "اسم",
+        "shortName": "اسم قصير",
+        "color": "اللون"
+      }
+    }
+  }
+  

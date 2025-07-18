@@ -1,0 +1,9 @@
+.layout-content {
+  display: flex;
+}
+main {
+  flex: 1;
+  padding: 16px;
+  height: calc(100vw - 250);
+  width: calc(100vw - 250);
+}
