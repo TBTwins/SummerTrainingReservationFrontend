@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { SharedLayoutComponent } from "../shared-layout/shared-layout.component";
+import { SharedLayoutComponent } from "../ui-common/shared-layout.component";
 import { RouterOutlet } from '@angular/router';
 
 @Component({

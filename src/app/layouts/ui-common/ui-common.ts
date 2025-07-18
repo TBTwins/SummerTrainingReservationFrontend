@@ -5,13 +5,13 @@ import { AppSidebarComponent } from './sidebar/sidebar';
 import { RouterOutlet } from '@angular/router';
 
 @Component({ // this is now required when using NgModule
-  selector: 'app-shared-layout',
-  templateUrl: './shared-layout.html',
-  styleUrls: ['./shared-layout.css'],
+  selector: 'app-ui-common',
+  templateUrl: './ui-common.html',
+  styleUrls: ['./ui-common.css'],
   imports:[AppHeaderComponent,
     AppFooterComponent,
     AppSidebarComponent,RouterOutlet]})
 
-export class SharedLayoutComponent {
+export class UiCommonComponent {
   // Component logic here
 }
